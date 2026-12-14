@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Move library · MotionGuru</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1360px;background:#091114;color:#f8f6ef;font:16px/1.5 system-ui;padding:26px 4vw 60px}header,nav,.row{display:flex;align-items:center;gap:9px;flex-wrap:wrap}header{justify-content:space-between;border-bottom:1px solid #304146;padding-bottom:18px}strong{letter-spacing:-.06em;font-size:23px}b,small{color:#7affcd}h1{font-size:clamp(32px,5vw,70px);letter-spacing:-.06em;margin:30px 0 0;line-height:1.15}p{color:#b7c8c8;margin:10px 0 20px}button,input,textarea,select{border:1px solid #35494c;border-radius:9px;background:#132025;color:inherit;font:inherit;padding:9px 13px;max-width:100%}button{cursor:pointer;font-weight:600;font-size:14px}button:hover,button[aria-pressed=true],.main{color:#091114;background:#7affcd}button:disabled{opacity:.45;cursor:default}input,textarea{width:100%}nav{margin:16px 0 22px}main{display:grid;grid-template-columns:1fr minmax(275px,28%);gap:22px;align-items:start}section{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:15px}article,aside{border:1px solid #26383b;border-radius:15px;overflow:hidden;background:#0f191d}article{display:flex;flex-direction:column}canvas{display:block;width:100%;aspect-ratio:16/9}article div{padding:15px;display:flex;flex-direction:column;flex:1}article p{flex:1;font-size:15px}aside{padding:18px;position:sticky;top:8px;max-height:95vh;overflow:auto}h2,h3{margin:0;letter-spacing:-.035em}small{font:13px monospace;letter-spacing:.04em}h3{font-size:21px}label{display:block;margin:12px 0 4px;font-size:14px}textarea{height:180px;font:14px/1.5 monospace}#picks button{margin:3px}#speed{max-width:100px}#seek{accent-color:#7affcd;padding:0;width:125px}#count{margin-left:auto}#jump{color:#7affcd}#notice{color:#ffb366}footer{margin:28px 0;color:#9caeb2}a{color:#7affcd}@media(max-width:810px){main{grid-template-columns:1fr}aside{position:static;max-height:none}#jump{position:fixed;bottom:11px;right:11px;padding:10px;background:#091114;border:1px solid #7affcd;border-radius:12px;z-index:4}header strong{font-size:20px}}
+</style>
+<header><strong>MotionGuru<b>.</b> <small>by Chaituverse</small></strong><div class="row"><select id="language" aria-label="Description language"><option>English</option><option>Tinglish</option></select><a id="jump" href="#brief">Brief (0)</a></div></header>
+<h1>What’s that move called?</h1>
+<p>Find a move by describing it. Compare the loops, then build a shot list in the order you want.</p>
+<input type="search" id="query" aria-label="Find a move" placeholder="Try chuttu, camera closer, highlight or C08">
+<nav><span class="row" id="filters"></span><small id="count"></small></nav>
+<div class="row" style="margin-bottom:18px"><button id="pause">Pause</button><input type="range" min="0" max="100" value="0" id="seek" aria-label="Scrub all previews"><select id="speed" aria-label="Playback speed"><option value="1">1×</option><option value=".5">0.5×</option><option value=".25">0.25×</option></select><small>Synced previews</small></div>
+<main><section id="cards"></section>
+<aside id="brief"><h2>Director’s brief</h2><p>Pick moves below the previews. Tap a selected name here to remove it.</p><div id="picks"></div>
+<label for="subject">Subject or title</label><input id="subject" placeholder="A presenter holding a globe">
+<label for="duration">Seconds per shot</label><input id="duration" type="number" min=".2" max="60" step=".1" value="2">
+<label for="notes">Direction</label><input id="notes" placeholder="Keep the face clear">
+<label for="output">AI prompt · English</label><textarea readonly id="output" placeholder="Your shot list appears here."></textarea>
+<div class="row"><button class="main" id="copy">Copy prompt</button><button id="save">Save VIDEO.md</button><button id="reset">Clear picks</button></div><div id="notice" role="status"></div>
+</aside></main>
+<footer>MotionGuru · 24 moves · Preview timing is illustrative. Camera distances describe a virtual scene. All selections stay on this device.</footer>
+<script>
+const data=[["C01","Pan","Turn the camera left or right from one spot.","Oke chota undi camera ni pakkaki thippu.","Turn right through 22° on a fixed tripod. Let the subject cross the frame without sliding the camera.","sideways look left right horizontal sweep"],["C02","Tilt","Pivot the lens up or down from a fixed point.","Camera ni unna chote paiki thippu.","Tilt upward through 16° to reveal the sky. Keep camera height and lens length fixed.","vertical up down nod"],["C03","Dolly in","Move closer so nearby objects grow faster than distant ones.","Camera ni subject daggariki teesukellu.","Move forward from 10 m to 5.5 m on a straight track. Lock the lens and show parallax in the foreground.","push in forward approach closer munduku daggaraku"],["C04","Zoom in","Narrow the field of view from one place.","Akkade undi lens tho subject ni peddaga chupinchu.","Keep the viewpoint fixed. Increase focal length by 1.8×, keeping the subject centered.","magnify enlarge lens closer daggara"],["C05","Tracking shot","Travel alongside a moving subject.","Subject tho paatu camera kuda kadalaali.","Match the subject’s lateral pace for 6 m. Keep a constant side view and allow the scenery to pass behind.","follow side walk ventane"],["C06","Orbit","Circle the subject and keep looking at it.","Subject chuttu thiruguthu madhyalo unchu.","Arc 80° around the subject at a fixed 10 m radius. Keep the lens aimed at its center.","arc round rotate circle tirugu chuttu"],["C07","Crane up","Lift the viewpoint to see over the foreground.","Camera ni paiki lepi painunchi chupinchu.","Raise the camera 5 m while pitching down to hold the subject in frame. Reveal the ground behind it.","rise jib lift high top"],["C08","Dolly zoom","Keep subject size steady while the background changes scale.","Subject size maarchakunda background size maarali.","Track back from 10 m to 16 m while increasing focal length by 60%. Lock the subject height in frame.","vertigo background stretch pull"],["M01","Pop-in","Grow past the final size and settle.","Konchem peddaga vachi normal size ki raavali.","Scale the mark from 0 to 112% in the first two thirds, then settle to 100% without drifting.","bounce scale appear"],["M02","Stagger","Start repeated actions a little apart.","Okati tarvatha inkoti raavali.","Bring five markers up from the baseline. Offset each start by 12% of the shot and land them on one line.","delay sequence cards one by one"],["M03","Burst","Send short accents out from one point.","Madhya nunchi chinna geethalu bayataki vellaali.","Fire 12 rays around the mark. Expand the ring, then shorten the rays until only the mark remains.","spark explode radial emoji"],["M04","Path draw","Reveal a stroke along its route.","Geetha mellaga geesinattu kanipinchaali.","Trace a curved route left to right with a small dot at the leading edge. Keep the finished path visible.","line draw graph stroke chart geetha"],["M05","Count-up","Animate a number from zero to its target.","Sunna nunchi final number varaku peragaali.","Count from zero to the supplied value. Slow near the target, align the digits and hold the exact final value. Use 1280 only for a demo.","number counter followers digits"],["M06","Wipe","Sweep a boundary across two scenes.","Oka vaipu nunchi kottha scene raavali.","Move a vertical edge from left to right. Keep both compositions stationary as the new one replaces the old one.","transition replace slide reveal"],["M07","Iris reveal","Open a circular window onto another layer.","Circle peddadavuthu lopala scene kanipinchaali.","Grow a circular matte outward from the focal point until it covers all four corners. Keep the artwork at native scale.","mask aperture round circle"],["M08","Carousel","Bring the next card into the center.","Cards ni pakkaki jaripi next card chupinchu.","Slide a set of cards left by one position. Scale up the incoming center card as the previous one recedes.","swipe stack gallery slides"],["T01","Mask reveal","Slide letters into a fixed reading window.","Text kindanunchi paiki bayataki raavali.","Set a fixed clipping rectangle around the title. Slide the line up one line height and ease into its baseline.","hidden crop title bottom"],["T02","Typewriter","Reveal a phrase one character at a time.","Okkokka aksharam type chesinattu raavali.","Reveal the phrase one grapheme at a time with a narrow caret. Keep earlier characters anchored.","typing cursor letters"],["T03","Kinetic typography","Give each word its own emphasis and landing.","Prathi padam beat ki kadalaali.","Bring each word from a different vertical offset. Land in reading order on the spoken beats with a slight overshoot.","kinetic text bounce beat"],["T04","Active word","Move a highlight along a spoken phrase.","Cheppe padam maatrame highlight cheyi.","Anchor the full caption. Shift a high-contrast highlight to each word at its actual onset. Use equal spacing only in a mockup.","karaoke captions highlight current"],["T05","Tracking expansion","Increase spacing between letters.","Aksharala madhya gap penchu.","Keep the word centered and widen the spacing from 0 to 0.18 em. Preserve glyph proportions.","spacing spread letters"],["T06","Text behind subject","Let the foreground hide part of the title.","Naa venakala text pettu.","Place the title beneath a tracked subject matte. Slide it behind the silhouette while keeping key letters readable.","cutout behind person masking depth venaka"],["T07","Underline draw","Draw emphasis below one phrase.","Mukhyamaina maata kinda geetha geeyi.","Draw a single accent stroke beneath the phrase starting at its left edge. Stop before the last descender.","marker pen highlight line"],["T08","Split title","Bring two halves together on a seam.","Rendu vaipula nunchi title kalavaali.","Clip the top and bottom halves of one title separately. Slide them in from opposite sides and land on the same baseline.","split text join halves"]]
+</script><script>
+// Cameras use world space in metres. Frame time runs from 0 to 1.
+function paint(c,id,t){
+ const pi=Math.PI, tau=pi*2, sin=Math.sin, cos=Math.cos,
+ clamp=x=>Math.min(1,Math.max(0,x)),smooth=x=>clamp(x)**2*(3-2*clamp(x)),
+ p=smooth(t), mint='#7affcd', white='#f8f6ef', gold='#ffb366', dark='#111c22', violet='#bba1ff'
+ const box=(x,y,w,h,col)=>{c.fillStyle=col;c.fillRect(x,y,w,h)}
+ function dot(x,y,r,col){c.fillStyle=col;c.beginPath();c.arc(x,y,r,0,tau);c.fill()}
+ function line(a,b,col,w=2){if(!a||!b)return;c.strokeStyle=col;c.lineWidth=w;c.beginPath();c.moveTo(...a);c.lineTo(...b);c.stroke()}
+ function txt(s,x,y,size,col=white){c.font='bold '+size+'px sans-serif';c.textAlign='center';c.textBaseline='middle';c.fillStyle=col;c.fillText(s,x,y)}
+ function clip(y,h,cb){c.save();c.beginPath();c.rect(0,y,640,h);c.clip();cb();c.restore()}
+ box(0,0,640,360,dark)
+ if(id[0]==='C'){
+  let x=0,y=1.5,z=-10,yaw=0,pitch=0,f=465,s=0
+  switch(id){
+   case 'C01':yaw=(p-.5)*.384;break
+   case 'C02':pitch=(p-.5)*.279;break
+   case 'C03':z+=4.5*p;break
+   case 'C04':f*=1+.8*p;break
+   case 'C05':x=s=6*t-3;break
+   case 'C06':yaw=(p-.5)*1.396;x=-10*sin(yaw);z=-10*cos(yaw);break
+   case 'C07':y+=5*p;pitch=Math.atan2(1.5-y,10);break
+   case 'C08':z-=6*p;f*=1+.6*p
+  }
+  function project(X,Y,Z){
+   let a=X-x,b=Y-y,d=Z-z,r=a*sin(yaw)+d*cos(yaw),depth=r*cos(pitch)+b*sin(pitch)
+   if(depth<.15)return null
+   return [320+f*(a*cos(yaw)-d*sin(yaw))/depth,180-f*(b*cos(pitch)-r*sin(pitch))/depth]
+  }
+  function face(points,color){
+   let v=points.map(q=>project(...q));if(v.some(q=>!q))return
+   c.fillStyle=color;c.beginPath();v.forEach(q=>c.lineTo(...q));c.closePath();c.fill()
+  }
+  box(0,0,640,360,'#223342')
+  let horizon=180+f*Math.tan(pitch)
+  box(0,horizon,640,480,'#122126')
+  dot(510-380*yaw,horizon-138,33,gold)
+  for(let i=-50;i<=50;i++){
+   let h=2+Math.abs(sin(i*23))*6
+   face([[i*2,0,18],[i*2,h,18],[i*2+1.9,h,18],[i*2+1.9,0,18]],i%3?'#38525f':'#4b6770')
+  }
+  for(let i=-24;i<25;i++)for(let j=-9;j<25;j++){
+   let a=project(i,0,j);line(a,project(i+1,0,j),'#335058',1);line(a,project(i,0,j+1),'#335058',1)
+  }
+  function pillar(a,b,h,w,col){
+   face([[a-w,0,b],[a+w,0,b],[a+w,h,b],[a-w,h,b]],col)
+   let side=x>a?w:-w
+   face([[a+side,0,b],[a+side,h,b],[a+side,h,b+2*w],[a+side,0,b+2*w]],'#44787b')
+   if(y>h)face([[a-w,h,b],[a+w,h,b],[a+w,h,b+2*w],[a-w,h,b+2*w]],white)
+  }
+  for(let i=-6;i<=6;i++)pillar(i*4,7,2+cos(i)*.8,.48,violet)
+  pillar(s,0,1.85,.64,mint)
+  let A=project(s,2.55,0),B=project(s+.57,2.55,0)
+  dot(...A,Math.hypot(A[0]-B[0],A[1]-B[1]),gold)
+  for(let i of [-1,1])pillar(3.15*i,-3,1.25,.23,white)
+  return
+ }
+ for(let x=20;x<640;x+=30)for(let y=15;y<360;y+=30)dot(x,y,1,'#304146')
+ const bounce=u=>1+3*(u-1)**3+2*(u-1)**2
+ switch(id){
+ case 'M01':dot(320,180,82*Math.max(0,bounce(t)),mint);break
+ case 'M02':for(let j=0;j<5;j++){let q=smooth((t-.12*j)/.52);box(121+j*84,250-144*q,60,144*q,[mint,gold,violet,white,mint][j])}break
+ case 'M03':dot(320,180,39*smooth(t*3),gold);for(let i=0;i<12;i++){let u=i*tau/12,at=r=>[320+cos(u)*r,180+sin(u)*r];line(at(40+115*p),at(40+115*smooth(t*1.8)),mint,8*(1-t)+.01)}break
+ case 'M04':{let at=u=>[65+510*u,244-120*u+43*sin(12*u)];for(let j=1;j<=250*p;j++)line(at((j-1)/250),at(j/250),mint,6);dot(...at(p),11,gold)}break
+ case 'M05':txt(Math.round(1280*(1-(1-t)**3)).toLocaleString('en-US'),320,180,115,mint);break
+ case 'M06':case 'M07':
+  txt('RAW',320,180,100);c.save();c.beginPath()
+  if(id==='M06')c.rect(0,0,640*p,360);else c.arc(320,180,370*p,0,tau)
+  c.clip();box(0,0,640,360,mint);txt('EDIT',320,180,100,dark);c.restore();break
+ case 'M08':for(let i=-1;i<3;i++){let x=320+205*(i-p),w=90-19*Math.min(1,Math.abs(i-p));box(x-w,180-w*1.3,2*w,2.6*w,[gold,mint,violet,white][i+1]);txt('0'+(i+2),x,180,55,dark)}break
+ case 'T01':clip(116,125,()=>txt('OPEN',320,320-p*140,110));break
+ case 'T02':{let s='Chaituverse'.slice(0,Math.floor(11*t+.01));c.textAlign='left';c.font='bold 68px monospace';c.fillStyle=white;c.fillText(s,70,202);box(74+c.measureText(s).width,143,5,72,mint)}break
+ case 'T03':case 'T04':['MAKE','IT','MOVE'].forEach((word,i)=>{
+  let active=Math.min(2,Math.floor(3*t))===i&&id==='T04',x=[146,315,484][i]
+  if(active){let w=i===1?73:194;box(x-w/2,138,w,84,mint)}
+  let u=clamp((t-i*.24)/.52)
+  if(id==='T04'||u>0)txt(word,x,id==='T04'?180:180+(i%2?-1:1)*190*(1-bounce(u)),54,active?dark:white)
+ });break
+ case 'T05':Array.from('SPACE').forEach((v,i)=>txt(v,320+(i-2)*(83+20*p),180,109,mint));break
+ case 'T06':txt('STORY',230+180*p,144,126);dot(318,224,66,gold);dot(318,394,135,violet);break
+ case 'T07':txt('Focus',320,164,106);line([168,234],[168+304*p,224],gold,11);break
+ case 'T08':clip(0,180,()=>txt('CUT',320-480*(1-p),186,160));clip(180,180,()=>txt('CUT',320+480*(1-p),186,160))
+ }
+}
+if(typeof module!=='undefined'&&module.exports)module.exports=paint
+
+</script><script>
+const $=id=>document.getElementById(id),groups={A:'All',C:'Camera',M:'Graphics',T:'Typography'}
+let group='A',selection=[],views=[],running=!matchMedia('(prefers-reduced-motion: reduce)').matches,phase=running?0:.62,last=0
+function matches(row,query){
+ const hay=row.join(' ').toLowerCase()
+ return query.toLowerCase().replace(/[^a-z0-9 ]/g,' ').split(/ +/).every(word=>hay.includes(word))
+}
+function makeBrief(rows,subject,duration,note){
+ if(!rows.length)return ''
+ const d=Math.min(60,Math.max(.2,Number(duration)||2))
+ return ['# MotionGuru shot list','Use a vertical 9:16 frame. Subject or title — '+(subject.trim()||'the supplied subject')+'.',note.trim(),...rows.map(([id,name,,,spec],i)=>'## '+(i*d).toFixed(2)+'–'+((i+1)*d).toFixed(2)+' s · '+id+' · '+name+'\n\n'+spec),'Honor the shot lengths above. Keep the face and subtitles clear. Flag any camera move that requires new footage or a 3D scene.'].filter(Boolean).join('\n\n')
+}
+function button(text,action){let b=document.createElement('button');b.textContent=text;b.onclick=action;return b}
+function sync(){
+ $('picks').replaceChildren(...selection.map(row=>button(row[1]+' ×',()=>toggle(row))))
+ $('jump').textContent='Brief ('+selection.length+')'
+ for(let [row,,b] of views){const active=selection.includes(row);b.textContent=active?'✓ Selected':'＋ Add to brief';b.setAttribute('aria-pressed',String(active))}
+ $('output').value=makeBrief(selection,$('subject').value,$('duration').value,$('notes').value)
+ for(let id of ['copy','save','reset'])$(id).disabled=!selection.length
+ $('notice').textContent=''
+}
+function toggle(row){selection=selection.includes(row)?selection.filter(r=>r!==row):selection.concat([row]);sync()}
+function show(){
+ views=[];$('cards').replaceChildren()
+ for(let b of $('filters').children)b.setAttribute('aria-pressed',String(group===b.value))
+ for(let row of data){
+  if((group!=='A'&&row[0][0]!==group)||!matches(row,$('query').value))continue
+  let a=document.createElement('article')
+  a.innerHTML='<canvas width="640" height="360"></canvas><div><small></small><h3></h3><p></p></div>'
+  let canvas=a.querySelector('canvas'),b=button('',()=>toggle(row))
+  a.querySelector('small').textContent=row[0]+' / '+groups[row[0][0]]
+  a.querySelector('h3').textContent=row[1]
+  a.querySelector('p').textContent=row[2+$('language').selectedIndex]
+  a.lastChild.append(b);$('cards').append(a);views.push([row,canvas.getContext('2d'),b])
+ }
+ $('count').textContent=views.length+' moves'
+ if(!views.length)$('cards').textContent='Try a shorter word or select All.'
+ sync();draw(true)
+}
+function draw(all=false){
+ $('seek').value=Math.min(100,phase*100)
+ for(let [row,c] of views){
+ let r=c.canvas.getBoundingClientRect()
+ if(all||r.bottom>0&&r.top<innerHeight)paint(c,row[0],Math.min(1,phase))
+ }
+}
+function tick(now){if(running&&now-last>=32){phase=(phase+Math.min(60,now-last)*Number($('speed').value)/2100)%1.26;last=now;draw()}requestAnimationFrame(tick)}
+function play(v){running=v;$('pause').textContent=v?'Pause':'Play';draw(true)}
+$('pause').onclick=()=>play(!running)
+$('seek').oninput=()=>{phase=Number($('seek').value)/100;play(false)}
+for(let k in groups){let b=button(groups[k],()=>{group=k;show()});b.value=k;$('filters').append(b)}
+$('query').oninput=$('language').onchange=show
+for(let id of ['subject','duration','notes'])$(id).oninput=sync
+$('reset').onclick=()=>{selection=[];sync()}
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText($('output').value);$('notice').textContent='Copied'}catch{$('output').select();$('notice').textContent=document.execCommand('copy')?'Copied':'Copy the selected text manually.'}}
+$('save').onclick=()=>{let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([$('output').value],{type:'text/markdown;charset=utf-8'}));a.download='VIDEO.md';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)}
+show();play(running);requestAnimationFrame(tick)
+</script></html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Move library · MotionGuru</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1360px;background:#091114;color:#f8f6ef;font:16px/1.5 system-ui;padding:26px 4vw 60px}header,nav,.row{display:flex;align-items:center;gap:9px;flex-wrap:wrap}header{justify-content:space-between;border-bottom:1px solid #304146;padding-bottom:18px}strong{letter-spacing:-.06em;font-size:23px}b,small{color:#7affcd}h1{font-size:clamp(32px,5vw,70px);letter-spacing:-.06em;margin:30px 0 0;line-height:1.15}p{color:#b7c8c8;margin:10px 0 20px}button,input,textarea,select{border:1px solid #35494c;border-radius:9px;background:#132025;color:inherit;font:inherit;padding:9px 13px;max-width:100%}button{cursor:pointer;font-weight:600;font-size:14px}button:hover,button[aria-pressed=true],.main{color:#091114;background:#7affcd}button:disabled{opacity:.45;cursor:default}input,textarea{width:100%}nav{margin:16px 0 22px}main{display:grid;grid-template-columns:1fr minmax(275px,28%);gap:22px;align-items:start}section{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:15px}article,aside{border:1px solid #26383b;border-radius:15px;overflow:hidden;background:#0f191d}article{display:flex;flex-direction:column}canvas{display:block;width:100%;aspect-ratio:16/9}article div{padding:15px;display:flex;flex-direction:column;flex:1}article p{flex:1;font-size:15px}aside{padding:18px;position:sticky;top:8px;max-height:95vh;overflow:auto}h2,h3{margin:0;letter-spacing:-.035em}small{font:13px monospace;letter-spacing:.04em}h3{font-size:21px}label{display:block;margin:12px 0 4px;font-size:14px}textarea{height:180px;font:14px/1.5 monospace}#picks button{margin:3px}#speed{max-width:100px}#seek{accent-color:#7affcd;padding:0;width:125px}#count{margin-left:auto}#jump{color:#7affcd}#notice{color:#ffb366}footer{margin:28px 0;color:#9caeb2}a{color:#7affcd}@media(max-width:810px){main{grid-template-columns:1fr}aside{position:static;max-height:none}#jump{position:fixed;bottom:11px;right:11px;padding:10px;background:#091114;border:1px solid #7affcd;border-radius:12px;z-index:4}header strong{font-size:20px}}
+</style>
+<header><strong>MotionGuru<b>.</b> <small>by Chaituverse</small></strong><div class="row"><select id="language" aria-label="Description language"><option>English</option><option>Tinglish</option></select><a id="jump" href="#brief">Brief (0)</a></div></header>
+<h1>What’s that move called?</h1>
+<p>Find a move by describing it. Compare the loops, then build a shot list in the order you want.</p>
+<input type="search" id="query" aria-label="Find a move" placeholder="Try chuttu, camera closer, highlight or C08">
+<nav><span class="row" id="filters"></span><small id="count"></small></nav>
+<div class="row" style="margin-bottom:18px"><button id="pause">Pause</button><input type="range" min="0" max="100" value="0" id="seek" aria-label="Scrub all previews"><select id="speed" aria-label="Playback speed"><option value="1">1×</option><option value=".5">0.5×</option><option value=".25">0.25×</option></select><small>Synced previews</small></div>
+<main><section id="cards"></section>
+<aside id="brief"><h2>Director’s brief</h2><p>Pick moves below the previews. Tap a selected name here to remove it.</p><div id="picks"></div>
+<label for="subject">Subject or title</label><input id="subject" placeholder="A presenter holding a globe">
+<label for="duration">Seconds per shot</label><input id="duration" type="number" min=".2" max="60" step=".1" value="2">
+<label for="notes">Direction</label><input id="notes" placeholder="Keep the face clear">
+<label for="output">AI prompt · English</label><textarea readonly id="output" placeholder="Your shot list appears here."></textarea>
+<div class="row"><button class="main" id="copy">Copy prompt</button><button id="save">Save VIDEO.md</button><button id="reset">Clear picks</button></div><div id="notice" role="status"></div>
+</aside></main>
+<footer>MotionGuru · 24 moves · Preview timing is illustrative. Camera distances describe a virtual scene. All selections stay on this device.</footer>
+<script>
+const data=/*CATALOG*/
+</script><script>
+/*DRAW*/
+</script><script>
+const $=id=>document.getElementById(id),groups={A:'All',C:'Camera',M:'Graphics',T:'Typography'}
+let group='A',selection=[],views=[],running=!matchMedia('(prefers-reduced-motion: reduce)').matches,phase=running?0:.62,last=0
+function matches(row,query){
+ const hay=row.join(' ').toLowerCase()
+ return query.toLowerCase().replace(/[^a-z0-9 ]/g,' ').split(/ +/).every(word=>hay.includes(word))
+}
+function makeBrief(rows,subject,duration,note){
+ if(!rows.length)return ''
+ const d=Math.min(60,Math.max(.2,Number(duration)||2))
+ return ['# MotionGuru shot list','Use a vertical 9:16 frame. Subject or title — '+(subject.trim()||'the supplied subject')+'.',note.trim(),...rows.map(([id,name,,,spec],i)=>'## '+(i*d).toFixed(2)+'–'+((i+1)*d).toFixed(2)+' s · '+id+' · '+name+'\n\n'+spec),'Honor the shot lengths above. Keep the face and subtitles clear. Flag any camera move that requires new footage or a 3D scene.'].filter(Boolean).join('\n\n')
+}
+function button(text,action){let b=document.createElement('button');b.textContent=text;b.onclick=action;return b}
+function sync(){
+ $('picks').replaceChildren(...selection.map(row=>button(row[1]+' ×',()=>toggle(row))))
+ $('jump').textContent='Brief ('+selection.length+')'
+ for(let [row,,b] of views){const active=selection.includes(row);b.textContent=active?'✓ Selected':'＋ Add to brief';b.setAttribute('aria-pressed',String(active))}
+ $('output').value=makeBrief(selection,$('subject').value,$('duration').value,$('notes').value)
+ for(let id of ['copy','save','reset'])$(id).disabled=!selection.length
+ $('notice').textContent=''
+}
+function toggle(row){selection=selection.includes(row)?selection.filter(r=>r!==row):selection.concat([row]);sync()}
+function show(){
+ views=[];$('cards').replaceChildren()
+ for(let b of $('filters').children)b.setAttribute('aria-pressed',String(group===b.value))
+ for(let row of data){
+  if((group!=='A'&&row[0][0]!==group)||!matches(row,$('query').value))continue
+  let a=document.createElement('article')
+  a.innerHTML='<canvas width="640" height="360"></canvas><div><small></small><h3></h3><p></p></div>'
+  let canvas=a.querySelector('canvas'),b=button('',()=>toggle(row))
+  a.querySelector('small').textContent=row[0]+' / '+groups[row[0][0]]
+  a.querySelector('h3').textContent=row[1]
+  a.querySelector('p').textContent=row[2+$('language').selectedIndex]
+  a.lastChild.append(b);$('cards').append(a);views.push([row,canvas.getContext('2d'),b])
+ }
+ $('count').textContent=views.length+' moves'
+ if(!views.length)$('cards').textContent='Try a shorter word or select All.'
+ sync();draw(true)
+}
+function draw(all=false){
+ $('seek').value=Math.min(100,phase*100)
+ for(let [row,c] of views){
+ let r=c.canvas.getBoundingClientRect()
+ if(all||r.bottom>0&&r.top<innerHeight)paint(c,row[0],Math.min(1,phase))
+ }
+}
+function tick(now){if(running&&now-last>=32){phase=(phase+Math.min(60,now-last)*Number($('speed').value)/2100)%1.26;last=now;draw()}requestAnimationFrame(tick)}
+function play(v){running=v;$('pause').textContent=v?'Pause':'Play';draw(true)}
+$('pause').onclick=()=>play(!running)
+$('seek').oninput=()=>{phase=Number($('seek').value)/100;play(false)}
+for(let k in groups){let b=button(groups[k],()=>{group=k;show()});b.value=k;$('filters').append(b)}
+$('query').oninput=$('language').onchange=show
+for(let id of ['subject','duration','notes'])$(id).oninput=sync
+$('reset').onclick=()=>{selection=[];sync()}
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText($('output').value);$('notice').textContent='Copied'}catch{$('output').select();$('notice').textContent=document.execCommand('copy')?'Copied':'Copy the selected text manually.'}}
+$('save').onclick=()=>{let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([$('output').value],{type:'text/markdown;charset=utf-8'}));a.download='VIDEO.md';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)}
+show();play(running);requestAnimationFrame(tick)
+</script></html>
