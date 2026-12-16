@@ -13,6 +13,12 @@
   <img src="docs/media/hero-banner.webp" alt="MotionGuru AI by Chaituverse — 3D Motion, Captions & Sound Engine" width="100%" />
 </p>
 
+## Before & After Creative Vision *(Visual Direction)*
+
+| Raw Studio Clip *(Before)* | AI-Directed 3D Typography + Globe + Tinglish Captions *(After)* |
+| :---: | :---: |
+| <img src="docs/media/concept-before.webp" alt="Raw Studio Clip Before Editing" width="320" /> | <img src="docs/media/concept-after.webp" alt="AI-Directed 3D Typography, Globe, and Captions" width="320" /> |
+
 ---
 
 ## Why Creators & Developers Switch to MotionGuru AI
@@ -45,7 +51,7 @@ Explore [`examples/complete-30s-ai-reel/`](examples/complete-30s-ai-reel/README.
 
 | Behind-Presenter Eluru Geo Map (`GeoMapPin`) | Three.js Wet Mirror Floor (`Studio3DStage`) | Zero-Disk Pipe UI & 3D Emojis |
 | :---: | :---: | :---: |
-| <img src="docs/media/render-geomap-behind.webp" alt="Behind-Presenter Eluru Geo Radar Map" width="260" /> | <img src="docs/media/render-3d-stage.webp" alt="Three.js Wet Mirror Floor Extruded GURU Monolith" width="260" /> | <img src="examples/pipe-render-demo/still_preview_2s.png" alt="Zero-Disk Pipe 3D Phone and Emoji Preview" width="260" /> |
+| <img src="docs/media/render-geomap-behind.webp" alt="Behind-Presenter Eluru Geo Radar Map" width="260" /> | <img src="docs/media/render-3d-stage.webp" alt="Three.js Wet Mirror Floor Extruded GURU Monolith" width="260" /> | <img src="docs/media/render-pipe-2s.webp" alt="Zero-Disk Pipe 3D Phone and Emoji Preview" width="260" /> |
 
 <p align="center">
   <img src="docs/media/render-30s-sheet.webp" alt="Complete 30s Stitched 9:16 Tinglish Reel — 15-Frame Contact Sheet" width="100%" />
@@ -54,24 +60,24 @@ Explore [`examples/complete-30s-ai-reel/`](examples/complete-30s-ai-reel/README.
   <sub>Actual 15-frame contact sheet exported from <code>output_master_reel.mp4</code> (720×1280 @ 24fps, QC <code>PASS</code>, -14 LUFS)</sub>
 </p>
 
-### Visual Style Boards & Cursor Morph UI
+<p align="center">
+  <img src="examples/cursor-morph-widget/contact_sheet.png" alt="Zero-Disk Pillow Cursor Morph UI Widget Render" width="92%" />
+</p>
+<p align="center">
+  <sub>Deterministic Python + Pillow damped-spring Cursor Morph UI Widget render (12-frame contact sheet)</sub>
+</p>
 
-| Presenter & Explainer Layouts *(Style Board)* | Kinetic Type, Glass UI & Portal FX *(Style Board)* |
-| :---: | :---: |
-| <img src="docs/media/board-presenter.webp" alt="Presenter & Explainer Style Board" width="440" /> | <img src="docs/media/board-motion.webp" alt="Kinetic Motion & VFX Style Board" width="440" /> |
-
-<details>
-<summary><strong>Explore Full 35-Style Visual Direction Matrix &amp; Cursor Morph UI Widget</strong></summary>
+### 35 Creative Styles & Visual Direction Boards
 
 <p align="center">
   <img src="docs/media/style-matrix-35.webp" alt="MotionGuru AI 35 Creative Direction Styles" width="100%" />
 </p>
 
-<p align="center">
-  <img src="examples/cursor-morph-widget/contact_sheet.png" alt="Zero-Disk Pillow Cursor Morph UI Widget Render" width="90%" />
-</p>
-
-</details>
+| Presenter & Explainer | Photography & Cameras | 3D Emojis & Carousels |
+| :---: | :---: | :---: |
+| <img src="docs/media/board-presenter.webp" alt="Presenter & Explainer Style Board" width="290" /> | <img src="docs/media/board-photo.webp" alt="Photography & Camera Style Board" width="290" /> | <img src="docs/media/board-emoji-carousel.webp" alt="3D Emojis & Swipe Carousels Style Board" width="290" /> |
+| **Illustrated Storytelling** | **Handcrafted Clay, Paper & Felt** | **Kinetic Motion, Glass UI & Portal FX** |
+| <img src="docs/media/board-illustrated.webp" alt="Illustrated Storytelling Style Board" width="290" /> | <img src="docs/media/board-handcrafted.webp" alt="Handcrafted Clay Paper & Felt Style Board" width="290" /> | <img src="docs/media/board-motion.webp" alt="Kinetic Motion & VFX Style Board" width="290" /> |
 
 Plus see the synthetic talking-head starter fixture in [`examples/ai-technology-demo/`](examples/ai-technology-demo/README.md).
 
