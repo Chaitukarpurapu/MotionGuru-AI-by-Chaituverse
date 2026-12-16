@@ -1,0 +1,23 @@
+{
+  "has_audio": true,
+  "peak_db": 2.02,
+  "rms_db": -13.59,
+  "noise_floor_db": -33.42,
+  "clipping_detected": true,
+  "clipping_samples": 584,
+  "volume_consistency_score": 0.773,
+  "music_presence_estimated": true,
+  "speaking_speed_wpm": 163.5,
+  "silence_count": 1,
+  "silences": [
+    {
+      "start": 27.98,
+      "end": 30.0,
+      "duration": 2.02
+    }
+  ],
+  "filler_count": 0,
+  "fillers": [],
+  "retake_count": 0,
+  "retakes": []
+}

@@ -1,0 +1,142 @@
+{
+  "schema": "video-blueprint/1.0",
+  "video": {
+    "source": "E:\\MotionGuru-AI-by-Chaituverse\\examples\\complete-30s-ai-reel\\output_master_reel.mp4",
+    "filename": "output_master_reel.mp4",
+    "width": 720,
+    "height": 1280,
+    "aspect_ratio": "9:16",
+    "orientation": "portrait",
+    "fps": 24.0,
+    "duration": 30.0,
+    "codec": "h264",
+    "bitrate": 2679802,
+    "has_audio": true,
+    "audio_tracks": [
+      {
+        "index": 1,
+        "codec": "aac",
+        "sample_rate": 48000,
+        "channels": 2
+      }
+    ],
+    "confidence": {
+      "metadata": 1.0
+    }
+  },
+  "dna": {
+    "schema": "video-dna/1.0",
+    "measured": {
+      "duration_seconds": 30.0,
+      "resolution": "720x1280",
+      "aspect_ratio": "9:16",
+      "fps": 24.0,
+      "scene_count": 5,
+      "average_shot_duration_sec": 6.0,
+      "dominant_colors": [
+        "#0C0C0C",
+        "#242424",
+        "#0C2424",
+        "#3C3C3C",
+        "#0C240C"
+      ],
+      "lighting_profile": "low_key",
+      "speaking_speed_wpm": 163.5,
+      "rms_db": -13.59
+    },
+    "estimated": {
+      "editing_rhythm": "deliberate_cinematic",
+      "visual_density": "medium_clean",
+      "camera_language": "dynamic_motion",
+      "motion_intensity": "high",
+      "typography_system": "Sans display headline + readable lower-zone captions",
+      "caption_behavior": "Synchronized active-word emphasis inside 9:16/16:9 safe margins",
+      "transition_pattern": "Hard cuts on sentence boundaries with occasional whoosh bridge",
+      "sound_design_pattern": "Dialogue-first mix with ducked ambient bed and transient UI cues",
+      "story_structure": "Hook -> Context -> Visual Proof -> Takeaway"
+    }
+  },
+  "semantic": {
+    "main_subject": "MotionGuru AI",
+    "keywords": [
+      "entha",
+      "evolve",
+      "ayindho",
+      "thelusa",
+      "nenu",
+      "eluru",
+      "intlo",
+      "koorchoni",
+      "direct",
+      "nunchi",
+      "meetho",
+      "matladtunna."
+    ],
+    "entities": [
+      {
+        "term": "MotionGuru",
+        "normalized": "MotionGuru AI",
+        "category": "video_platform",
+        "disambiguation": "Chaituverse AI video editing ecosystem",
+        "timestamp": 11.53,
+        "confidence": 0.94
+      }
+    ],
+    "emotional_context": "educational_energetic",
+    "story_progression": [
+      {
+        "stage": "hook",
+        "start": 0.0,
+        "end": 3.0,
+        "summary": "AI ippudu entha evolve ayindho thelusa? Nenu Eluru"
+      },
+      {
+        "stage": "core_explanation",
+        "start": 3.0,
+        "end": 24.0,
+        "summary": "Key concepts & tool explanation"
+      },
+      {
+        "stage": "payoff_cta",
+        "start": 24.0,
+        "end": 30.0,
+        "summary": "ga render avtunnayi. Comment GURU for repo link!"
+      }
+    ],
+    "hook": "AI ippudu entha evolve ayindho thelusa? Nenu Eluru",
+    "educational_value": "Demonstrates spoken concepts with timed visual anchors",
+    "call_to_action": "ga render avtunnayi. Comment GURU for repo link!",
+    "recommended_negative_space": "top_left",
+    "creative_opportunities": [
+      {
+        "trigger_word": "evolve",
+        "timestamp": 1.201,
+        "component": "RotatingGlobe",
+        "layer_type": "threejs",
+        "title": "RotatingGlobe",
+        "reason": "Global evolution / AI scale metaphor",
+        "confidence": 0.84
+      },
+      {
+        "trigger_word": "edit",
+        "timestamp": 9.12,
+        "component": "TimelinePreviewCard",
+        "layer_type": "ui",
+        "title": "TimelinePreviewCard",
+        "reason": "Multitrack edit demonstration",
+        "confidence": 0.84
+      },
+      {
+        "trigger_word": "MotionGuru",
+        "timestamp": 11.53,
+        "component": "BrandFeatureCard",
+        "layer_type": "logo",
+        "title": "MotionGuru AI",
+        "subtitle": "Chaituverse AI video editing ecosystem",
+        "reason": "Introduce authorized/clean card when 'MotionGuru AI' is spoken",
+        "confidence": 0.9
+      }
+    ],
+    "confidence": 0.86
+  }
+}

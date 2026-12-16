@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "video": "E:\\MotionGuru-AI-by-Chaituverse\\examples\\cursor-morph-widget\\cursor_morph_demo.mp4",
+  "metadata": {
+    "source": "E:\\MotionGuru-AI-by-Chaituverse\\examples\\cursor-morph-widget\\cursor_morph_demo.mp4",
+    "filename": "cursor_morph_demo.mp4",
+    "width": 1080,
+    "height": 1080,
+    "aspect_ratio": "1:1",
+    "orientation": "square",
+    "fps": 30.0,
+    "duration": 6.0,
+    "codec": "h264",
+    "bitrate": 330825,
+    "has_audio": true,
+    "audio_tracks": [
+      {
+        "index": 1,
+        "codec": "aac",
+        "sample_rate": 48000,
+        "channels": 2
+      }
+    ],
+    "confidence": {
+      "metadata": 1.0
+    }
+  },
+  "passed": [
+    "Valid stream geometry (1080x1080, 6.0s, 30.0 fps)",
+    "Aspect ratio matches 1:1",
+    "Zero unintended black frame intervals (>=0.4s)",
+    "No unintended frozen frames (>=2.0s)",
+    "Clean headroom (max -0.7 dBFS, mean -20.5 dBFS)"
+  ],
+  "warnings": [],
+  "failures": [],
+  "suggestions": [],
+  "auto_fixed": []
+}

@@ -1,0 +1,11 @@
+{
+  "intensities": [
+    {"id": "minimal", "label": "Minimal", "desc": "Clean presenter hold, subtle captions, max 1 graphic per 10s."},
+    {"id": "clean", "label": "Clean", "desc": "Editorial lower-zone captions, gentle push-ins, clean negative-space cards."},
+    {"id": "professional", "label": "Professional", "desc": "Balanced active-word captions, context-aware graphics, synced UI SFX."},
+    {"id": "dynamic", "label": "Dynamic", "desc": "Faster beat emphasis, punch zooms, animated workflow diagrams."},
+    {"id": "cinematic", "label": "Cinematic", "desc": "Filmic contrast, slow camera push-in, restrained depth visuals."},
+    {"id": "high_energy", "label": "High Energy", "desc": "Bold podcast typography, punch transitions, high impact SFX."},
+    {"id": "experimental", "label": "Experimental", "desc": "Oversized masked typography, glitch textures, procedural 3D."]
+  }
+}

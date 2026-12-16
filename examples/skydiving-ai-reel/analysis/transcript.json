@@ -1,0 +1,211 @@
+{
+  "language": "tinglish",
+  "source": "provided",
+  "word_count": 15,
+  "text": "AI entha develop ayindho thelusaa? Nenu Eluru lo intlo koorchoni... Aakasam lo nunchi meetho maatlauthunna.",
+  "sentences": [
+    {
+      "id": "sent_01",
+      "start": 0.6,
+      "end": 2.38,
+      "text": "AI entha develop ayindho thelusaa?",
+      "word_count": 5
+    },
+    {
+      "id": "sent_02",
+      "start": 3.4,
+      "end": 5.05,
+      "text": "Nenu Eluru lo intlo koorchoni...",
+      "word_count": 5
+    },
+    {
+      "id": "sent_03",
+      "start": 6.15,
+      "end": 8.8,
+      "text": "Aakasam lo nunchi meetho maatlauthunna.",
+      "word_count": 5
+    }
+  ],
+  "words": [
+    {
+      "w": "AI",
+      "s": 0.6,
+      "e": 0.9
+    },
+    {
+      "w": "entha",
+      "s": 0.9,
+      "e": 1.2
+    },
+    {
+      "w": "develop",
+      "s": 1.2,
+      "e": 1.65
+    },
+    {
+      "w": "ayindho",
+      "s": 1.65,
+      "e": 2.0
+    },
+    {
+      "w": "thelusaa?",
+      "s": 2.0,
+      "e": 2.38
+    },
+    {
+      "w": "Nenu",
+      "s": 3.4,
+      "e": 3.72
+    },
+    {
+      "w": "Eluru",
+      "s": 3.72,
+      "e": 4.02
+    },
+    {
+      "w": "lo",
+      "s": 4.02,
+      "e": 4.22
+    },
+    {
+      "w": "intlo",
+      "s": 4.22,
+      "e": 4.55
+    },
+    {
+      "w": "koorchoni...",
+      "s": 4.55,
+      "e": 5.05
+    },
+    {
+      "w": "Aakasam",
+      "s": 6.15,
+      "e": 6.65
+    },
+    {
+      "w": "lo",
+      "s": 6.65,
+      "e": 6.85
+    },
+    {
+      "w": "nunchi",
+      "s": 6.85,
+      "e": 7.25
+    },
+    {
+      "w": "meetho",
+      "s": 7.8,
+      "e": 8.15
+    },
+    {
+      "w": "maatlauthunna.",
+      "s": 8.15,
+      "e": 8.8
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.55,
+      "end": 2.42,
+      "text": "AI entha develop ayindho thelusaa?",
+      "words": [
+        {
+          "w": "AI",
+          "s": 0.6,
+          "e": 0.9
+        },
+        {
+          "w": "entha",
+          "s": 0.9,
+          "e": 1.2
+        },
+        {
+          "w": "develop",
+          "s": 1.2,
+          "e": 1.65
+        },
+        {
+          "w": "ayindho",
+          "s": 1.65,
+          "e": 2.0
+        },
+        {
+          "w": "thelusaa?",
+          "s": 2.0,
+          "e": 2.38
+        }
+      ]
+    },
+    {
+      "start": 3.35,
+      "end": 5.1,
+      "text": "Nenu Eluru lo intlo koorchoni...",
+      "words": [
+        {
+          "w": "Nenu",
+          "s": 3.4,
+          "e": 3.72
+        },
+        {
+          "w": "Eluru",
+          "s": 3.72,
+          "e": 4.02
+        },
+        {
+          "w": "lo",
+          "s": 4.02,
+          "e": 4.22
+        },
+        {
+          "w": "intlo",
+          "s": 4.22,
+          "e": 4.55
+        },
+        {
+          "w": "koorchoni...",
+          "s": 4.55,
+          "e": 5.05
+        }
+      ]
+    },
+    {
+      "start": 6.1,
+      "end": 7.3,
+      "text": "Aakasam lo nunchi",
+      "words": [
+        {
+          "w": "Aakasam",
+          "s": 6.15,
+          "e": 6.65
+        },
+        {
+          "w": "lo",
+          "s": 6.65,
+          "e": 6.85
+        },
+        {
+          "w": "nunchi",
+          "s": 6.85,
+          "e": 7.25
+        }
+      ]
+    },
+    {
+      "start": 7.75,
+      "end": 8.95,
+      "text": "meetho maatlauthunna.",
+      "words": [
+        {
+          "w": "meetho",
+          "s": 7.8,
+          "e": 8.15
+        },
+        {
+          "w": "maatlauthunna.",
+          "s": 8.15,
+          "e": 8.8
+        }
+      ]
+    }
+  ]
+}

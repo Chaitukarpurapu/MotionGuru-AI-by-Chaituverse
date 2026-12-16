@@ -1,0 +1,13 @@
+{
+  "measured_motion": "static",
+  "events": [
+    {
+      "preset": "push_in",
+      "mode": "2d_simulated",
+      "start": 0.3,
+      "end": 3.2,
+      "intensity": 0.1,
+      "easing": "ease-in-out"
+    }
+  ]
+}

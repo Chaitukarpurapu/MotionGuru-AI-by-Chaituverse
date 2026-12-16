@@ -1,0 +1,45 @@
+{
+  "main_subject": "entha",
+  "keywords": [
+    "entha",
+    "develop",
+    "ayindho",
+    "thelusaa",
+    "nenu",
+    "eluru",
+    "intlo",
+    "koorchoni...",
+    "aakasam",
+    "nunchi",
+    "meetho",
+    "maatlauthunna."
+  ],
+  "entities": [],
+  "emotional_context": "educational_energetic",
+  "story_progression": [
+    {
+      "stage": "hook",
+      "start": 0.0,
+      "end": 3.0,
+      "summary": "AI entha develop ayindho thelusaa? Nenu Eluru lo"
+    },
+    {
+      "stage": "core_explanation",
+      "start": 3.0,
+      "end": 8.02,
+      "summary": "Key concepts & tool explanation"
+    },
+    {
+      "stage": "payoff_cta",
+      "start": 8.02,
+      "end": 10.03,
+      "summary": "lo intlo koorchoni... Aakasam lo nunchi meetho maatlauthunna."
+    }
+  ],
+  "hook": "AI entha develop ayindho thelusaa? Nenu Eluru lo",
+  "educational_value": "Demonstrates spoken concepts with timed visual anchors",
+  "call_to_action": "lo intlo koorchoni... Aakasam lo nunchi meetho maatlauthunna.",
+  "recommended_negative_space": "bottom_right",
+  "creative_opportunities": [],
+  "confidence": 0.86
+}

@@ -1,0 +1,32 @@
+[Script Info]
+Title: MotionGuru AI Captions (Script Duo)
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: MotionGuru,Impact,82,&H0047E0FD,&H005E3FF4,&H000F0A09,&H90000000,-1,0,0,0,100,100,0,0,1,3,1,2,54,54,422,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.35,0:00:02.50,MotionGuru,,0,0,0,,AI ippudu entha evolve ayindho thelusa?
+Dialogue: 0,0:00:02.85,0:00:04.65,MotionGuru,,0,0,0,,Nenu Eluru lo intlo koorchoni
+Dialogue: 0,0:00:04.70,0:00:05.65,MotionGuru,,0,0,0,,direct ga sky lo
+Dialogue: 0,0:00:05.66,0:00:06.95,MotionGuru,,0,0,0,,nunchi meetho matladtunna.
+Dialogue: 0,0:00:07.30,0:00:09.10,MotionGuru,,0,0,0,,Normal ga oka 40-sec reel
+Dialogue: 0,0:00:09.12,0:00:11.08,MotionGuru,,0,0,0,,edit cheyadaniki 4 hrs padtundi.
+Dialogue: 0,0:00:11.20,0:00:13.30,MotionGuru,,0,0,0,,Kaani MotionGuru lo oka prompt isthe,
+Dialogue: 0,0:00:13.38,0:00:14.03,MotionGuru,,0,0,0,,3D skills,
+Dialogue: 0,0:00:14.03,0:00:15.05,MotionGuru,,0,0,0,,pro sound effects
+Dialogue: 0,0:00:15.08,0:00:16.65,MotionGuru,,0,0,0,,anni auto ga set avtay.
+Dialogue: 0,0:00:16.72,0:00:17.75,MotionGuru,,0,0,0,,Ikkada choodandi—
+Dialogue: 0,0:00:17.85,0:00:19.35,MotionGuru,,0,0,0,,Tinglish dual-font captions,
+Dialogue: 0,0:00:19.45,0:00:20.80,MotionGuru,,0,0,0,,floating 3D phone mockups,
+Dialogue: 0,0:00:20.85,0:00:22.30,MotionGuru,,0,0,0,,glossy 3D emojis,
+Dialogue: 0,0:00:22.35,0:00:23.85,MotionGuru,,0,0,0,,and cinema whoosh impacts,
+Dialogue: 0,0:00:23.95,0:00:25.35,MotionGuru,,0,0,0,,anni oka normal Windows laptop
+Dialogue: 0,0:00:25.38,0:00:26.68,MotionGuru,,0,0,0,,lo free ga render avtunnayi.
+Dialogue: 0,0:00:27.15,0:00:29.85,MotionGuru,,0,0,0,,Comment GURU for repo link!

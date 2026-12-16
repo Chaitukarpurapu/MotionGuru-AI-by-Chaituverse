@@ -1,0 +1,42 @@
+{
+  "status": "PASS",
+  "video": "E:\\MotionGuru-AI-by-Chaituverse\\examples\\ai-technology-demo\\output_demo.mp4",
+  "metadata": {
+    "source": "E:\\MotionGuru-AI-by-Chaituverse\\examples\\ai-technology-demo\\output_demo.mp4",
+    "filename": "output_demo.mp4",
+    "width": 720,
+    "height": 1280,
+    "aspect_ratio": "9:16",
+    "orientation": "portrait",
+    "fps": 24.0,
+    "duration": 8.5,
+    "codec": "h264",
+    "bitrate": 1276523,
+    "has_audio": true,
+    "audio_tracks": [
+      {
+        "index": 1,
+        "codec": "aac",
+        "sample_rate": 48000,
+        "channels": 2
+      }
+    ],
+    "confidence": {
+      "metadata": 1.0
+    }
+  },
+  "passed": [
+    "Valid stream geometry (720x1280, 8.5s, 24.0 fps)",
+    "Aspect ratio matches 9:16",
+    "Zero unintended black frame intervals (>=0.4s)",
+    "No unintended frozen frames (>=2.0s)",
+    "Clean headroom (max -0.2 dBFS, mean -14.9 dBFS)",
+    "Pacing, layer density, transitions, and sound balance look intentional and clean.",
+    "Caption readability score 100/100 (13.45 chars/s)",
+    "Captions positioned inside platform safe zone (y=0.74)"
+  ],
+  "warnings": [],
+  "failures": [],
+  "suggestions": [],
+  "auto_fixed": []
+}

@@ -1,4 +1,4 @@
-name: Phase 1 tests
+name: MotionGuru CI
 
 on:
   push:
@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
 
 jobs:
-  test:
+  python-tests:
     name: Python 3.12 / ${{ matrix.os }}
     runs-on: ${{ matrix.os }}
     strategy:
@@ -25,7 +25,7 @@ jobs:
         if: runner.os == 'Linux'
         run: |
           sudo apt-get update
-          sudo apt-get install -y ffmpeg
+          sudo apt-get install -y ffmpeg fonts-dejavu-core
       - name: Install FFmpeg (Windows)
         if: runner.os == 'Windows'
         shell: pwsh
@@ -35,6 +35,26 @@ jobs:
           ffmpeg -version
           ffprobe -version
       - name: Install package and test tools
-        run: python -m pip install -e ".[dev]"
-      - name: Run tests
+        run: python -m pip install -e ".[dev,vision]"
+      - name: Run pytest suite
         run: python -m pytest -q
+
+  web-build:
+    name: Next.js Typecheck & Build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Install web dependencies
+        working-directory: apps/web
+        run: npm ci
+      - name: Typecheck
+        working-directory: apps/web
+        run: |
+          npm run typecheck
+          npm run lint
+      - name: Build production app
+        working-directory: apps/web
+        run: npm run build

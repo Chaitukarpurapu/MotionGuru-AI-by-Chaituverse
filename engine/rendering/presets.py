@@ -1,0 +1,80 @@
+"""30 Camera Presets, 23 Transition Presets, Export Presets, and Low-Spec Performance Modes."""
+
+from __future__ import annotations
+
+CAMERA_PRESETS = [
+    {"id": "dolly_in", "index": 1, "name": "Dolly In", "mode": "real_3d", "desc": "Physical camera translation along Z-axis toward 3D subject.", "default_speed": 1.0, "easing": "ease-in-out", "use_case": "Product showcase & 3D scene immersion"},
+    {"id": "dolly_out", "index": 2, "name": "Dolly Out", "mode": "real_3d", "desc": "Physical backward camera translation revealing wider 3D environment.", "default_speed": 0.9, "easing": "ease-out", "use_case": "Context reveal & ending pullback"},
+    {"id": "push_in", "index": 3, "name": "Push In", "mode": "2d_simulated", "desc": "Smooth 1.00 -> 1.12 scale interpolation applied to flat footage.", "default_speed": 0.8, "easing": "ease-in-out", "use_case": "Talking-head emphasis without cutting"},
+    {"id": "pull_out", "index": 4, "name": "Pull Out", "mode": "2d_simulated", "desc": "Smooth 1.12 -> 1.00 scale release on flat video.", "default_speed": 0.8, "easing": "ease-out", "use_case": "Transitioning out of intense point"},
+    {"id": "punch_zoom", "index": 5, "name": "Punch Zoom", "mode": "2d_simulated", "desc": "Snappy 1.00 -> 1.18 crop punch synced to vocal transients.", "default_speed": 1.8, "easing": "ease-out", "use_case": "Hook energy & keyword impact"},
+    {"id": "crash_zoom", "index": 6, "name": "Crash Zoom", "mode": "2d_simulated", "desc": "Rapid exponential zoom burst (1.00 -> 1.38) with motion feel.", "default_speed": 2.4, "easing": "ease-in", "use_case": "Comedy / shock beat"},
+    {"id": "slow_cinematic_zoom", "index": 7, "name": "Slow Cinematic Zoom", "mode": "2d_simulated", "desc": "Imperceptible 1.00 -> 1.06 creep over 4–8 seconds.", "default_speed": 0.35, "easing": "linear", "use_case": "Documentary & emotional monologue"},
+    {"id": "orbit", "index": 8, "name": "Orbit", "mode": "real_3d", "desc": "360° azimuthal revolution around 3D focal target.", "default_speed": 0.7, "easing": "linear", "use_case": "3D Globe, hardware product, neural model"},
+    {"id": "arc_shot", "index": 9, "name": "Arc Shot", "mode": "real_3d", "desc": "Curved 45°–110° lateral sweep maintaining lookAt target.", "default_speed": 0.85, "easing": "ease-in-out", "use_case": "Hero reveal in 3D space"},
+    {"id": "tracking_shot", "index": 10, "name": "Tracking Shot", "mode": "real_3d", "desc": "Camera translates parallel to moving 3D subject.", "default_speed": 1.0, "easing": "linear", "use_case": "Walking character / animated timeline"},
+    {"id": "pan_left", "index": 11, "name": "Pan Left", "mode": "2d_simulated", "desc": "Horizontal crop slide rightward-to-left across overscanned footage.", "default_speed": 0.9, "easing": "ease-in-out", "use_case": "Revealing side UI card"},
+    {"id": "pan_right", "index": 12, "name": "Pan Right", "mode": "2d_simulated", "desc": "Horizontal crop slide leftward-to-right.", "default_speed": 0.9, "easing": "ease-in-out", "use_case": "Shifting focus across dual subjects"},
+    {"id": "tilt_up", "index": 13, "name": "Tilt Up", "mode": "2d_simulated", "desc": "Vertical framing sweep upward.", "default_speed": 0.75, "easing": "ease-out", "use_case": "Architectural or presenter reveal"},
+    {"id": "tilt_down", "index": 14, "name": "Tilt Down", "mode": "2d_simulated", "desc": "Vertical framing sweep downward.", "default_speed": 0.75, "easing": "ease-out", "use_case": "Desk / product workspace reveal"},
+    {"id": "crane_shot", "index": 15, "name": "Crane Shot", "mode": "real_3d", "desc": "Simultaneous elevation + backward pitch over 3D diorama.", "default_speed": 0.6, "easing": "ease-in-out", "use_case": "Scene finale"},
+    {"id": "drone_reveal", "index": 16, "name": "Drone Reveal", "mode": "real_3d", "desc": "High-altitude glide rising above horizon.", "default_speed": 0.65, "easing": "ease-out", "use_case": "Scale & world-building"},
+    {"id": "top_down_reveal", "index": 17, "name": "Top-Down Reveal", "mode": "real_3d", "desc": "90° nadir bird's-eye look down onto layout.", "default_speed": 0.8, "easing": "ease-in-out", "use_case": "Workflow diagrams & flat-lays"},
+    {"id": "dutch_angle", "index": 18, "name": "Dutch Angle", "mode": "2d_simulated", "desc": "6°–14° Z-axis frame roll for tension.", "default_speed": 1.0, "easing": "ease-out", "use_case": "Suspense, glitch, warning beats"},
+    {"id": "dolly_zoom", "index": 19, "name": "Dolly Zoom", "mode": "real_3d", "desc": "Opposite FOV widening while dollying in (Vertigo effect).", "default_speed": 1.1, "easing": "ease-in-out", "use_case": "Plot twist or realization"},
+    {"id": "whip_pan", "index": 20, "name": "Whip Pan", "mode": "2d_simulated", "desc": "High-velocity directional horizontal blur sweep.", "default_speed": 2.5, "easing": "ease-in-out", "use_case": "Fast topic switch"},
+    {"id": "rack_focus", "index": 21, "name": "Rack Focus", "mode": "2d_simulated", "desc": "Simulated foreground/background Gaussian blur shift.", "default_speed": 1.2, "easing": "ease-in-out", "use_case": "Shifting attention to floating card"},
+    {"id": "handheld_sim", "index": 22, "name": "Handheld Simulation", "mode": "2d_simulated", "desc": "Low-amplitude organic Perlin/sinusoidal micro-drift.", "default_speed": 1.0, "easing": "linear", "use_case": "Authentic vlog & documentary energy"},
+    {"id": "parallax_movement", "index": 23, "name": "Parallax Movement", "mode": "real_3d", "desc": "Depth-layered foreground/midground/background offset.", "default_speed": 0.8, "easing": "ease-in-out", "use_case": "Floating Antigravity UI & cutouts"},
+    {"id": "object_follow", "index": 24, "name": "Object-Follow Camera", "mode": "real_3d", "desc": "Camera locks smoothly to moving 3D node trajectory.", "default_speed": 1.1, "easing": "ease-out", "use_case": "Data packet / rocket / timeline cursor"},
+    {"id": "first_person", "index": 25, "name": "First-Person Camera", "mode": "real_3d", "desc": "Eye-level forward traverse through 3D corridors.", "default_speed": 1.0, "easing": "linear", "use_case": "Immersive tech walkthrough"},
+    {"id": "camera_roll", "index": 26, "name": "Camera Roll", "mode": "2d_simulated", "desc": "Controlled rotational tilt transition around center.", "default_speed": 1.3, "easing": "ease-in-out", "use_case": "Dynamic beat sync"},
+    {"id": "speed_ramp", "index": 27, "name": "Speed Ramp", "mode": "2d_simulated", "desc": "Time-remapped ease between fast traverse and slow impact.", "default_speed": 1.6, "easing": "ease-in-out", "use_case": "B-roll & action highlights"},
+    {"id": "macro_push_in", "index": 28, "name": "Macro Push-In", "mode": "real_3d", "desc": "Close-focal push toward micro chip/interface detail.", "default_speed": 0.7, "easing": "ease-out", "use_case": "UI detail & hardware closeup"},
+    {"id": "infinite_zoom", "index": 29, "name": "Infinite Zoom", "mode": "real_3d", "desc": "Recursive nested scale cascade through portal frames.", "default_speed": 1.2, "easing": "ease-in-out", "use_case": "Mind-bending concept transitions"},
+    {"id": "cinematic_flythrough", "index": 30, "name": "Cinematic Fly-Through", "mode": "real_3d", "desc": "Multi-waypoint Catmull-Rom spline camera path.", "default_speed": 0.9, "easing": "ease-in-out", "use_case": "3D architecture & ecosystem tour"},
+]
+
+TRANSITION_PRESETS = [
+    {"id": "match_cut", "name": "Match Cut", "duration": 0.0, "context": "Shared subject geometry across two scenes"},
+    {"id": "whip_pan", "name": "Whip Pan", "duration": 0.35, "context": "Fast energetic topic switch"},
+    {"id": "mask_wipe", "name": "Mask Wipe", "duration": 0.45, "context": "Subject or bar sweeps across frame"},
+    {"id": "blur_transition", "name": "Blur Transition", "duration": 0.4, "context": "Soft dreamy passage of time"},
+    {"id": "zoom_transition", "name": "Zoom Transition", "duration": 0.4, "context": "Diving deeper into concept or screen"},
+    {"id": "paper_tear", "name": "Paper Tear", "duration": 0.5, "context": "Editorial / documentary collage cut"},
+    {"id": "film_burn", "name": "Film Burn", "duration": 0.55, "context": "Analog storytelling & archival warmth"},
+    {"id": "light_leak", "name": "Light Leak", "duration": 0.5, "context": "Lifestyle, fashion, or emotional bridge"},
+    {"id": "glitch", "name": "Glitch", "duration": 0.25, "context": "AI/tech disruption or error emphasis"},
+    {"id": "rgb_split", "name": "RGB Split", "duration": 0.3, "context": "High-energy cyber/tech accent"},
+    {"id": "shutter", "name": "Shutter", "duration": 0.25, "context": "Photography or snapshot beat"},
+    {"id": "object_occlusion", "name": "Object Occlusion", "duration": 0.45, "context": "Foreground card passes camera to reveal next clip"},
+    {"id": "luma_fade", "name": "Luma Fade", "duration": 0.6, "context": "Moody highlight-to-shadow cinema dissolve"},
+    {"id": "directional_wipe", "name": "Directional Wipe", "duration": 0.4, "context": "Clean UI / comparison reveal"},
+    {"id": "spin", "name": "Spin", "duration": 0.35, "context": "Playful high-energy reel switch"},
+    {"id": "camera_flash", "name": "Camera Flash", "duration": 0.2, "context": "Punchy highlight / news snapshot"},
+    {"id": "liquid_displacement", "name": "Liquid Displacement", "duration": 0.5, "context": "Fluid creative or experimental motion"},
+    {"id": "ink_reveal", "name": "Ink Reveal", "duration": 0.6, "context": "Documentary & historical chapter title"},
+    {"id": "page_flip", "name": "Page Flip", "duration": 0.5, "context": "Dossier, book, or educational chapter"},
+    {"id": "digital_scan", "name": "Digital Scan", "duration": 0.45, "context": "AI analysis & telemetry reveal"},
+    {"id": "portal_transition", "name": "Portal Transition", "duration": 0.55, "context": "3D fly-through into next world"},
+    {"id": "cube_3d", "name": "3D Cube", "duration": 0.5, "context": "Spatial multi-face showcase"},
+    {"id": "seamless_loop", "name": "Seamless Loop", "duration": 0.4, "context": "Reels/Shorts end-to-start circular bridge"},
+]
+
+EXPORT_PRESETS = {
+    "instagram_reels": {"label": "Instagram Reels", "width": 1080, "height": 1920, "aspect": "9:16", "fps": 30, "format": "mp4"},
+    "youtube_shorts": {"label": "YouTube Shorts", "label_short": "YT Shorts", "width": 1080, "height": 1920, "aspect": "9:16", "fps": 30, "format": "mp4"},
+    "youtube_landscape": {"label": "YouTube Landscape", "width": 1920, "height": 1080, "aspect": "16:9", "fps": 30, "format": "mp4"},
+    "instagram_square": {"label": "Instagram Square", "width": 1080, "height": 1080, "aspect": "1:1", "fps": 30, "format": "mp4"},
+    "instagram_portrait": {"label": "Instagram Portrait", "width": 1080, "height": 1350, "aspect": "4:5", "fps": 30, "format": "mp4"},
+    "whatsapp": {"label": "WhatsApp Compact", "width": 720, "height": 1280, "aspect": "9:16", "fps": 24, "format": "mp4"},
+    "custom": {"label": "Custom Dimensions", "width": 1080, "height": 1920, "aspect": "custom", "fps": 30, "format": "mp4"},
+}
+
+PERFORMANCE_MODES = {
+    "low_spec": {"label": "Low Spec (CPU Windows Default)", "proxy_scale": 0.5, "ffmpeg_preset": "ultrafast", "crf": 22, "globe_rings": 8, "particles": 18, "workers": 1},
+    "balanced": {"label": "Balanced CPU", "proxy_scale": 0.75, "ffmpeg_preset": "veryfast", "crf": 19, "globe_rings": 12, "particles": 36, "workers": 2},
+    "high_quality": {"label": "High Quality Master", "proxy_scale": 1.0, "ffmpeg_preset": "medium", "crf": 16, "globe_rings": 16, "particles": 64, "workers": 4},
+    "gpu_accelerated": {"label": "GPU Accelerated (NVENC/QSV if available)", "proxy_scale": 1.0, "ffmpeg_preset": "p4", "crf": 16, "globe_rings": 18, "particles": 80, "workers": 4},
+    "cloud_optional": {"label": "Optional Cloud Offload (User-configured)", "proxy_scale": 1.0, "ffmpeg_preset": "slow", "crf": 15, "globe_rings": 20, "particles": 90, "workers": 4},
+}

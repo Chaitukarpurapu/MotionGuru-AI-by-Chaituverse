@@ -1,0 +1,1055 @@
+{
+  "schema_version": "2.0",
+  "id": "proj_1797326095",
+  "name": "AI Technology Evolution — Tinglish Demo",
+  "created_at": "2026-12-15T09:14:55.165486+00:00",
+  "updated_at": "2026-12-15T09:14:55.166487+00:00",
+  "source_media": [
+    {
+      "id": "src_main",
+      "path": "examples/ai-technology-demo/source_demo.mp4"
+    }
+  ],
+  "metadata": {
+    "width": 720,
+    "height": 1280,
+    "fps": 24,
+    "duration": 8.5,
+    "aspect": "9:16",
+    "performance_mode": "low_spec"
+  },
+  "transcript": {
+    "language": "tinglish",
+    "source": "provided",
+    "word_count": 15,
+    "text": "ChatGPT ippudu chaala evolve ayindi. Claude and Antigravity laanti AI tools tho editing automate cheyochu.",
+    "sentences": [
+      {
+        "id": "sent_01",
+        "start": 0.3,
+        "end": 3.2,
+        "text": "ChatGPT ippudu chaala evolve ayindi.",
+        "word_count": 5
+      },
+      {
+        "id": "sent_02",
+        "start": 3.5,
+        "end": 8.45,
+        "text": "Claude and Antigravity laanti AI tools tho editing automate cheyochu.",
+        "word_count": 10
+      }
+    ],
+    "words": [
+      {
+        "w": "ChatGPT",
+        "s": 0.3,
+        "e": 0.9
+      },
+      {
+        "w": "ippudu",
+        "s": 1.0,
+        "e": 1.4
+      },
+      {
+        "w": "chaala",
+        "s": 1.5,
+        "e": 1.9
+      },
+      {
+        "w": "evolve",
+        "s": 2.0,
+        "e": 2.6
+      },
+      {
+        "w": "ayindi.",
+        "s": 2.7,
+        "e": 3.2
+      },
+      {
+        "w": "Claude",
+        "s": 3.5,
+        "e": 4.0
+      },
+      {
+        "w": "and",
+        "s": 4.1,
+        "e": 4.3
+      },
+      {
+        "w": "Antigravity",
+        "s": 4.4,
+        "e": 5.1
+      },
+      {
+        "w": "laanti",
+        "s": 5.2,
+        "e": 5.6
+      },
+      {
+        "w": "AI",
+        "s": 5.7,
+        "e": 6.0
+      },
+      {
+        "w": "tools",
+        "s": 6.1,
+        "e": 6.5
+      },
+      {
+        "w": "tho",
+        "s": 6.6,
+        "e": 6.9
+      },
+      {
+        "w": "editing",
+        "s": 7.0,
+        "e": 7.5
+      },
+      {
+        "w": "automate",
+        "s": 7.6,
+        "e": 8.1
+      },
+      {
+        "w": "cheyochu.",
+        "s": 8.1,
+        "e": 8.45
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "scene_01",
+      "start": 0.0,
+      "end": 8.5,
+      "duration": 8.5,
+      "confidence": 0.85
+    }
+  ],
+  "tracks": {
+    "video": [
+      {
+        "id": "v_main",
+        "source": "src_main",
+        "start": 0.0,
+        "end": 8.5
+      }
+    ],
+    "audio": [
+      {
+        "id": "a_voice",
+        "source": "src_main",
+        "volume": 1.0,
+        "muted": false
+      }
+    ],
+    "captions": {
+      "style": "active_word",
+      "language": "tinglish",
+      "y": 0.74,
+      "safe_zone": true,
+      "keywords": []
+    },
+    "motion_layers": [
+      {
+        "component": "BrandFeatureCard",
+        "type": "logo",
+        "title": "ChatGPT",
+        "subtitle": "AI Assistant",
+        "accent": "#10A37F",
+        "start": 0.3,
+        "end": 2.5,
+        "position": {
+          "x": 0.76,
+          "y": 0.23
+        },
+        "scale": 0.85,
+        "depth": "safe_side_panel",
+        "animation": {
+          "entry": "float_in",
+          "exit": "fade_out",
+          "easing": "ease-out"
+        },
+        "sound": {
+          "asset": "pop",
+          "offset": 0.0
+        },
+        "id": "brandfeaturecard_001"
+      },
+      {
+        "component": "RotatingGlobe",
+        "type": "threejs",
+        "title": "NEURAL EVOLUTION",
+        "accent": "#38BDF8",
+        "neural_lines": true,
+        "particles": true,
+        "start": 2.0,
+        "end": 5.0,
+        "position": {
+          "x": 0.24,
+          "y": 0.22
+        },
+        "scale": 0.72,
+        "depth": "safe_side_panel",
+        "animation": {
+          "entry": "smooth_scale",
+          "exit": "fade_out",
+          "easing": "ease-out"
+        },
+        "sound": {
+          "asset": "whoosh",
+          "offset": 0.0
+        },
+        "camera": "push_in",
+        "id": "rotatingglobe_002"
+      },
+      {
+        "component": "BrandFeatureCard",
+        "type": "logo",
+        "title": "Claude",
+        "subtitle": "Anthropic AI",
+        "accent": "#D97757",
+        "start": 3.5,
+        "end": 5.8,
+        "position": {
+          "x": 0.23,
+          "y": 0.23
+        },
+        "scale": 0.82,
+        "depth": "safe_side_panel",
+        "animation": {
+          "entry": "smooth_scale",
+          "exit": "fade_out",
+          "easing": "ease-out"
+        },
+        "sound": {
+          "asset": "notification",
+          "offset": 0.0
+        },
+        "id": "brandfeaturecard_003"
+      },
+      {
+        "component": "FloatingInterfaceCard",
+        "type": "ui",
+        "title": "Google Antigravity",
+        "subtitle": "Agentic AI Workspace",
+        "accent": "#8B5CF6",
+        "parallax": true,
+        "start": 4.4,
+        "end": 6.9,
+        "position": {
+          "x": 0.77,
+          "y": 0.25
+        },
+        "scale": 0.84,
+        "depth": "safe_side_panel",
+        "animation": {
+          "entry": "float_in",
+          "exit": "fade_out",
+          "easing": "spring"
+        },
+        "sound": {
+          "asset": "digital_interface",
+          "offset": 0.0
+        },
+        "id": "floatinginterfacecard_004"
+      },
+      {
+        "component": "WorkflowDiagram",
+        "type": "motion",
+        "title": "AUTO-EDIT PIPELINE",
+        "nodes": [
+          "Script",
+          "Voice",
+          "3D FX",
+          "MP4"
+        ],
+        "accent": "#38BDF8",
+        "start": 7.6,
+        "end": 8.5,
+        "position": {
+          "x": 0.5,
+          "y": 0.24
+        },
+        "scale": 0.88,
+        "depth": "safe_side_panel",
+        "animation": {
+          "entry": "slide_up",
+          "exit": "fade_out",
+          "easing": "ease-out"
+        },
+        "sound": {
+          "asset": "mechanical",
+          "offset": 0.05
+        },
+        "id": "workflowdiagram_005"
+      }
+    ],
+    "camera_events": [
+      {
+        "preset": "push_in",
+        "mode": "2d_simulated",
+        "start": 0.3,
+        "end": 3.2,
+        "intensity": 0.1,
+        "easing": "ease-in-out"
+      }
+    ],
+    "transitions": [],
+    "sfx_events": [
+      {
+        "time": 0.3,
+        "asset": "pop",
+        "volume": 0.65,
+        "reason": "Sync to BrandFeatureCard"
+      },
+      {
+        "time": 2.0,
+        "asset": "whoosh",
+        "volume": 0.65,
+        "reason": "Sync to RotatingGlobe"
+      },
+      {
+        "time": 3.5,
+        "asset": "notification",
+        "volume": 0.65,
+        "reason": "Sync to BrandFeatureCard"
+      },
+      {
+        "time": 4.4,
+        "asset": "digital_interface",
+        "volume": 0.65,
+        "reason": "Sync to FloatingInterfaceCard"
+      },
+      {
+        "time": 7.65,
+        "asset": "mechanical",
+        "volume": 0.65,
+        "reason": "Sync to WorkflowDiagram"
+      }
+    ],
+    "music": null
+  },
+  "keyframes": {},
+  "assets": [],
+  "brand": {
+    "id": "chaituverse",
+    "name": "CHAITUVERSE",
+    "accent": "#8B5CF6",
+    "secondary": "#38BDF8",
+    "font_head": "Poppins",
+    "font_body": "Inter"
+  },
+  "export_settings": {
+    "preset": "instagram_reels",
+    "format": "mp4",
+    "resolution": "720x1280",
+    "fps": 24,
+    "loudness_lufs": -14.0,
+    "keep_original_voice": true
+  },
+  "locks": {
+    "scenes": [],
+    "layers": []
+  },
+  "edit_history": {
+    "cursor": -1,
+    "undo_stack": [
+      {
+        "label": "Director add BrandFeatureCard",
+        "timestamp": "2026-12-15T09:14:55.166487+00:00",
+        "tracks": {
+          "video": [
+            {
+              "id": "v_main",
+              "source": "src_main",
+              "start": 0.0,
+              "end": 8.5
+            }
+          ],
+          "audio": [
+            {
+              "id": "a_voice",
+              "source": "src_main",
+              "volume": 1.0,
+              "muted": false
+            }
+          ],
+          "captions": {
+            "style": "active_word",
+            "language": "tinglish",
+            "y": 0.74,
+            "safe_zone": true,
+            "keywords": []
+          },
+          "motion_layers": [],
+          "camera_events": [],
+          "transitions": [],
+          "sfx_events": [],
+          "music": null
+        },
+        "scenes": [
+          {
+            "id": "scene_01",
+            "start": 0.0,
+            "end": 8.5,
+            "duration": 8.5,
+            "confidence": 0.85
+          }
+        ],
+        "keyframes": {},
+        "brand": {
+          "id": "chaituverse",
+          "name": "CHAITUVERSE",
+          "accent": "#8B5CF6",
+          "secondary": "#38BDF8",
+          "font_head": "Poppins",
+          "font_body": "Inter"
+        },
+        "export_settings": {
+          "preset": "instagram_reels",
+          "format": "mp4",
+          "resolution": "720x1280",
+          "fps": 24,
+          "loudness_lufs": -14.0,
+          "keep_original_voice": true
+        }
+      },
+      {
+        "label": "Director add RotatingGlobe",
+        "timestamp": "2026-12-15T09:14:55.166487+00:00",
+        "tracks": {
+          "video": [
+            {
+              "id": "v_main",
+              "source": "src_main",
+              "start": 0.0,
+              "end": 8.5
+            }
+          ],
+          "audio": [
+            {
+              "id": "a_voice",
+              "source": "src_main",
+              "volume": 1.0,
+              "muted": false
+            }
+          ],
+          "captions": {
+            "style": "active_word",
+            "language": "tinglish",
+            "y": 0.74,
+            "safe_zone": true,
+            "keywords": []
+          },
+          "motion_layers": [
+            {
+              "component": "BrandFeatureCard",
+              "type": "logo",
+              "title": "ChatGPT",
+              "subtitle": "AI Assistant",
+              "accent": "#10A37F",
+              "start": 0.3,
+              "end": 2.5,
+              "position": {
+                "x": 0.76,
+                "y": 0.23
+              },
+              "scale": 0.85,
+              "depth": "safe_side_panel",
+              "animation": {
+                "entry": "float_in",
+                "exit": "fade_out",
+                "easing": "ease-out"
+              },
+              "sound": {
+                "asset": "pop",
+                "offset": 0.0
+              },
+              "id": "brandfeaturecard_001"
+            }
+          ],
+          "camera_events": [],
+          "transitions": [],
+          "sfx_events": [
+            {
+              "time": 0.3,
+              "asset": "pop",
+              "volume": 0.65,
+              "reason": "Sync to BrandFeatureCard"
+            }
+          ],
+          "music": null
+        },
+        "scenes": [
+          {
+            "id": "scene_01",
+            "start": 0.0,
+            "end": 8.5,
+            "duration": 8.5,
+            "confidence": 0.85
+          }
+        ],
+        "keyframes": {},
+        "brand": {
+          "id": "chaituverse",
+          "name": "CHAITUVERSE",
+          "accent": "#8B5CF6",
+          "secondary": "#38BDF8",
+          "font_head": "Poppins",
+          "font_body": "Inter"
+        },
+        "export_settings": {
+          "preset": "instagram_reels",
+          "format": "mp4",
+          "resolution": "720x1280",
+          "fps": 24,
+          "loudness_lufs": -14.0,
+          "keep_original_voice": true
+        }
+      },
+      {
+        "label": "Director add BrandFeatureCard",
+        "timestamp": "2026-12-15T09:14:55.166487+00:00",
+        "tracks": {
+          "video": [
+            {
+              "id": "v_main",
+              "source": "src_main",
+              "start": 0.0,
+              "end": 8.5
+            }
+          ],
+          "audio": [
+            {
+              "id": "a_voice",
+              "source": "src_main",
+              "volume": 1.0,
+              "muted": false
+            }
+          ],
+          "captions": {
+            "style": "active_word",
+            "language": "tinglish",
+            "y": 0.74,
+            "safe_zone": true,
+            "keywords": []
+          },
+          "motion_layers": [
+            {
+              "component": "BrandFeatureCard",
+              "type": "logo",
+              "title": "ChatGPT",
+              "subtitle": "AI Assistant",
+              "accent": "#10A37F",
+              "start": 0.3,
+              "end": 2.5,
+              "position": {
+                "x": 0.76,
+                "y": 0.23
+              },
+              "scale": 0.85,
+              "depth": "safe_side_panel",
+              "animation": {
+                "entry": "float_in",
+                "exit": "fade_out",
+                "easing": "ease-out"
+              },
+              "sound": {
+                "asset": "pop",
+                "offset": 0.0
+              },
+              "id": "brandfeaturecard_001"
+            },
+            {
+              "component": "RotatingGlobe",
+              "type": "threejs",
+              "title": "NEURAL EVOLUTION",
+              "accent": "#38BDF8",
+              "neural_lines": true,
+              "particles": true,
+              "start": 2.0,
+              "end": 5.0,
+              "position": {
+                "x": 0.24,
+                "y": 0.22
+              },
+              "scale": 0.72,
+              "depth": "safe_side_panel",
+              "animation": {
+                "entry": "smooth_scale",
+                "exit": "fade_out",
+                "easing": "ease-out"
+              },
+              "sound": {
+                "asset": "whoosh",
+                "offset": 0.0
+              },
+              "camera": "push_in",
+              "id": "rotatingglobe_002"
+            }
+          ],
+          "camera_events": [
+            {
+              "preset": "push_in",
+              "mode": "2d_simulated",
+              "start": 0.3,
+              "end": 3.2,
+              "intensity": 0.1,
+              "easing": "ease-in-out"
+            }
+          ],
+          "transitions": [],
+          "sfx_events": [
+            {
+              "time": 0.3,
+              "asset": "pop",
+              "volume": 0.65,
+              "reason": "Sync to BrandFeatureCard"
+            },
+            {
+              "time": 2.0,
+              "asset": "whoosh",
+              "volume": 0.65,
+              "reason": "Sync to RotatingGlobe"
+            }
+          ],
+          "music": null
+        },
+        "scenes": [
+          {
+            "id": "scene_01",
+            "start": 0.0,
+            "end": 8.5,
+            "duration": 8.5,
+            "confidence": 0.85
+          }
+        ],
+        "keyframes": {},
+        "brand": {
+          "id": "chaituverse",
+          "name": "CHAITUVERSE",
+          "accent": "#8B5CF6",
+          "secondary": "#38BDF8",
+          "font_head": "Poppins",
+          "font_body": "Inter"
+        },
+        "export_settings": {
+          "preset": "instagram_reels",
+          "format": "mp4",
+          "resolution": "720x1280",
+          "fps": 24,
+          "loudness_lufs": -14.0,
+          "keep_original_voice": true
+        }
+      },
+      {
+        "label": "Director add FloatingInterfaceCard",
+        "timestamp": "2026-12-15T09:14:55.166487+00:00",
+        "tracks": {
+          "video": [
+            {
+              "id": "v_main",
+              "source": "src_main",
+              "start": 0.0,
+              "end": 8.5
+            }
+          ],
+          "audio": [
+            {
+              "id": "a_voice",
+              "source": "src_main",
+              "volume": 1.0,
+              "muted": false
+            }
+          ],
+          "captions": {
+            "style": "active_word",
+            "language": "tinglish",
+            "y": 0.74,
+            "safe_zone": true,
+            "keywords": []
+          },
+          "motion_layers": [
+            {
+              "component": "BrandFeatureCard",
+              "type": "logo",
+              "title": "ChatGPT",
+              "subtitle": "AI Assistant",
+              "accent": "#10A37F",
+              "start": 0.3,
+              "end": 2.5,
+              "position": {
+                "x": 0.76,
+                "y": 0.23
+              },
+              "scale": 0.85,
+              "depth": "safe_side_panel",
+              "animation": {
+                "entry": "float_in",
+                "exit": "fade_out",
+                "easing": "ease-out"
+              },
+              "sound": {
+                "asset": "pop",
+                "offset": 0.0
+              },
+              "id": "brandfeaturecard_001"
+            },
+            {
+              "component": "RotatingGlobe",
+              "type": "threejs",
+              "title": "NEURAL EVOLUTION",
+              "accent": "#38BDF8",
+              "neural_lines": true,
+              "particles": true,
+              "start": 2.0,
+              "end": 5.0,
+              "position": {
+                "x": 0.24,
+                "y": 0.22
+              },
+              "scale": 0.72,
+              "depth": "safe_side_panel",
+              "animation": {
+                "entry": "smooth_scale",
+                "exit": "fade_out",
+                "easing": "ease-out"
+              },
+              "sound": {
+                "asset": "whoosh",
+                "offset": 0.0
+              },
+              "camera": "push_in",
+              "id": "rotatingglobe_002"
+            },
+            {
+              "component": "BrandFeatureCard",
+              "type": "logo",
+              "title": "Claude",
+              "subtitle": "Anthropic AI",
+              "accent": "#D97757",
+              "start": 3.5,
+              "end": 5.8,
+              "position": {
+                "x": 0.23,
+                "y": 0.23
+              },
+              "scale": 0.82,
+              "depth": "safe_side_panel",
+              "animation": {
+                "entry": "smooth_scale",
+                "exit": "fade_out",
+                "easing": "ease-out"
+              },
+              "sound": {
+                "asset": "notification",
+                "offset": 0.0
+              },
+              "id": "brandfeaturecard_003"
+            }
+          ],
+          "camera_events": [
+            {
+              "preset": "push_in",
+              "mode": "2d_simulated",
+              "start": 0.3,
+              "end": 3.2,
+              "intensity": 0.1,
+              "easing": "ease-in-out"
+            }
+          ],
+          "transitions": [],
+          "sfx_events": [
+            {
+              "time": 0.3,
+              "asset": "pop",
+              "volume": 0.65,
+              "reason": "Sync to BrandFeatureCard"
+            },
+            {
+              "time": 2.0,
+              "asset": "whoosh",
+              "volume": 0.65,
+              "reason": "Sync to RotatingGlobe"
+            },
+            {
+              "time": 3.5,
+              "asset": "notification",
+              "volume": 0.65,
+              "reason": "Sync to BrandFeatureCard"
+            }
+          ],
+          "music": null
+        },
+        "scenes": [
+          {
+            "id": "scene_01",
+            "start": 0.0,
+            "end": 8.5,
+            "duration": 8.5,
+            "confidence": 0.85
+          }
+        ],
+        "keyframes": {},
+        "brand": {
+          "id": "chaituverse",
+          "name": "CHAITUVERSE",
+          "accent": "#8B5CF6",
+          "secondary": "#38BDF8",
+          "font_head": "Poppins",
+          "font_body": "Inter"
+        },
+        "export_settings": {
+          "preset": "instagram_reels",
+          "format": "mp4",
+          "resolution": "720x1280",
+          "fps": 24,
+          "loudness_lufs": -14.0,
+          "keep_original_voice": true
+        }
+      },
+      {
+        "label": "Director add WorkflowDiagram",
+        "timestamp": "2026-12-15T09:14:55.166487+00:00",
+        "tracks": {
+          "video": [
+            {
+              "id": "v_main",
+              "source": "src_main",
+              "start": 0.0,
+              "end": 8.5
+            }
+          ],
+          "audio": [
+            {
+              "id": "a_voice",
+              "source": "src_main",
+              "volume": 1.0,
+              "muted": false
+            }
+          ],
+          "captions": {
+            "style": "active_word",
+            "language": "tinglish",
+            "y": 0.74,
+            "safe_zone": true,
+            "keywords": []
+          },
+          "motion_layers": [
+            {
+              "component": "BrandFeatureCard",
+              "type": "logo",
+              "title": "ChatGPT",
+              "subtitle": "AI Assistant",
+              "accent": "#10A37F",
+              "start": 0.3,
+              "end": 2.5,
+              "position": {
+                "x": 0.76,
+                "y": 0.23
+              },
+              "scale": 0.85,
+              "depth": "safe_side_panel",
+              "animation": {
+                "entry": "float_in",
+                "exit": "fade_out",
+                "easing": "ease-out"
+              },
+              "sound": {
+                "asset": "pop",
+                "offset": 0.0
+              },
+              "id": "brandfeaturecard_001"
+            },
+            {
+              "component": "RotatingGlobe",
+              "type": "threejs",
+              "title": "NEURAL EVOLUTION",
+              "accent": "#38BDF8",
+              "neural_lines": true,
+              "particles": true,
+              "start": 2.0,
+              "end": 5.0,
+              "position": {
+                "x": 0.24,
+                "y": 0.22
+              },
+              "scale": 0.72,
+              "depth": "safe_side_panel",
+              "animation": {
+                "entry": "smooth_scale",
+                "exit": "fade_out",
+                "easing": "ease-out"
+              },
+              "sound": {
+                "asset": "whoosh",
+                "offset": 0.0
+              },
+              "camera": "push_in",
+              "id": "rotatingglobe_002"
+            },
+            {
+              "component": "BrandFeatureCard",
+              "type": "logo",
+              "title": "Claude",
+              "subtitle": "Anthropic AI",
+              "accent": "#D97757",
+              "start": 3.5,
+              "end": 5.8,
+              "position": {
+                "x": 0.23,
+                "y": 0.23
+              },
+              "scale": 0.82,
+              "depth": "safe_side_panel",
+              "animation": {
+                "entry": "smooth_scale",
+                "exit": "fade_out",
+                "easing": "ease-out"
+              },
+              "sound": {
+                "asset": "notification",
+                "offset": 0.0
+              },
+              "id": "brandfeaturecard_003"
+            },
+            {
+              "component": "FloatingInterfaceCard",
+              "type": "ui",
+              "title": "Google Antigravity",
+              "subtitle": "Agentic AI Workspace",
+              "accent": "#8B5CF6",
+              "parallax": true,
+              "start": 4.4,
+              "end": 6.9,
+              "position": {
+                "x": 0.77,
+                "y": 0.25
+              },
+              "scale": 0.84,
+              "depth": "safe_side_panel",
+              "animation": {
+                "entry": "float_in",
+                "exit": "fade_out",
+                "easing": "spring"
+              },
+              "sound": {
+                "asset": "digital_interface",
+                "offset": 0.0
+              },
+              "id": "floatinginterfacecard_004"
+            }
+          ],
+          "camera_events": [
+            {
+              "preset": "push_in",
+              "mode": "2d_simulated",
+              "start": 0.3,
+              "end": 3.2,
+              "intensity": 0.1,
+              "easing": "ease-in-out"
+            }
+          ],
+          "transitions": [],
+          "sfx_events": [
+            {
+              "time": 0.3,
+              "asset": "pop",
+              "volume": 0.65,
+              "reason": "Sync to BrandFeatureCard"
+            },
+            {
+              "time": 2.0,
+              "asset": "whoosh",
+              "volume": 0.65,
+              "reason": "Sync to RotatingGlobe"
+            },
+            {
+              "time": 3.5,
+              "asset": "notification",
+              "volume": 0.65,
+              "reason": "Sync to BrandFeatureCard"
+            },
+            {
+              "time": 4.4,
+              "asset": "digital_interface",
+              "volume": 0.65,
+              "reason": "Sync to FloatingInterfaceCard"
+            }
+          ],
+          "music": null
+        },
+        "scenes": [
+          {
+            "id": "scene_01",
+            "start": 0.0,
+            "end": 8.5,
+            "duration": 8.5,
+            "confidence": 0.85
+          }
+        ],
+        "keyframes": {},
+        "brand": {
+          "id": "chaituverse",
+          "name": "CHAITUVERSE",
+          "accent": "#8B5CF6",
+          "secondary": "#38BDF8",
+          "font_head": "Poppins",
+          "font_body": "Inter"
+        },
+        "export_settings": {
+          "preset": "instagram_reels",
+          "format": "mp4",
+          "resolution": "720x1280",
+          "fps": 24,
+          "loudness_lufs": -14.0,
+          "keep_original_voice": true
+        }
+      }
+    ],
+    "redo_stack": []
+  },
+  "creative_director": {
+    "intensity": "professional",
+    "segmentation_confidence": 0.45,
+    "sentence_decisions": [
+      {
+        "sentence_id": "sent_01",
+        "communicated": "ChatGPT ippudu chaala evolve ayindi.",
+        "requires_visual_support": true,
+        "technique": "BrandFeatureCard, RotatingGlobe",
+        "placement": "safe_side_panel",
+        "coordinates": {
+          "x": 0.76,
+          "y": 0.23
+        },
+        "start": 0.3,
+        "end": 3.2,
+        "entry": "float_in",
+        "exit": "fade_out",
+        "sfx": "pop",
+        "camera_move": "push_in",
+        "restraint_note": "Positioned in negative space / behind presenter to maintain hierarchy."
+      },
+      {
+        "sentence_id": "sent_02",
+        "communicated": "Claude and Antigravity laanti AI tools tho editing automate cheyochu.",
+        "requires_visual_support": true,
+        "technique": "BrandFeatureCard, FloatingInterfaceCard, WorkflowDiagram",
+        "placement": "safe_side_panel",
+        "coordinates": {
+          "x": 0.23,
+          "y": 0.23
+        },
+        "start": 3.5,
+        "end": 8.45,
+        "entry": "smooth_scale",
+        "exit": "fade_out",
+        "sfx": "notification",
+        "camera_move": "hold",
+        "restraint_note": "Positioned in negative space / behind presenter to maintain hierarchy."
+      }
+    ]
+  }
+}

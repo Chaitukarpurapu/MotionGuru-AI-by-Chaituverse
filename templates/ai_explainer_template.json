@@ -1,0 +1,8 @@
+{
+  "template_id": "ai_technology_explainer",
+  "name": "AI Technology Tinglish Explainer",
+  "aspect": "9:16",
+  "intensity": "professional",
+  "caption_style": "active_word",
+  "layers": ["BrandFeatureCard", "RotatingGlobe", "FloatingInterfaceCard", "WorkflowDiagram"]
+}

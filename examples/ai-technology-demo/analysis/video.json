@@ -1,0 +1,38 @@
+{
+  "source": "E:\\MotionGuru-AI-by-Chaituverse\\examples\\ai-technology-demo\\source_demo.mp4",
+  "filename": "source_demo.mp4",
+  "width": 720,
+  "height": 1280,
+  "aspect_ratio": "9:16",
+  "orientation": "portrait",
+  "fps": 24.0,
+  "duration": 8.5,
+  "codec": "h264",
+  "bitrate": 220666,
+  "has_audio": true,
+  "audio_tracks": [
+    {
+      "index": 1,
+      "codec": "aac",
+      "sample_rate": 48000,
+      "channels": 1
+    }
+  ],
+  "confidence": {
+    "metadata": 1.0
+  },
+  "dominant_colors": [
+    "#0C2424",
+    "#0C0C24",
+    "#24243C",
+    "#0C0C0C",
+    "#CCB484"
+  ],
+  "lighting_condition": "low_key",
+  "mean_luminance": 0.119,
+  "camera_movement_estimate": "static",
+  "average_interframe_motion": 0.0013,
+  "visual_distraction_score": 0.004,
+  "existing_text_detected": false,
+  "existing_text_note": "OCR not run in low_spec mode; estimated visually from clean frame edges"
+}

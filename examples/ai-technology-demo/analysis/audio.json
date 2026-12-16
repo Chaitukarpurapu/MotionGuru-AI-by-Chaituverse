@@ -1,0 +1,17 @@
+{
+  "has_audio": true,
+  "peak_db": -7.09,
+  "rms_db": -15.87,
+  "noise_floor_db": -120.0,
+  "clipping_detected": false,
+  "clipping_samples": 0,
+  "volume_consistency_score": 0.036,
+  "music_presence_estimated": false,
+  "speaking_speed_wpm": 135.3,
+  "silence_count": 0,
+  "silences": [],
+  "filler_count": 0,
+  "fillers": [],
+  "retake_count": 0,
+  "retakes": []
+}

@@ -1,0 +1,24 @@
+{
+  "source": "C:\\Users\\ASUS\\.gemini\\antigravity\\brain\\ccfdff42-09d0-4440-9423-036bd1ae4178\\.user_uploaded\\media_1797337405776_fe139935.mp4",
+  "filename": "media_1797337405776_fe139935.mp4",
+  "width": 720,
+  "height": 1280,
+  "aspect_ratio": "9:16",
+  "orientation": "portrait",
+  "fps": 24.0,
+  "duration": 10.0267,
+  "codec": "h264",
+  "bitrate": 3219038,
+  "has_audio": true,
+  "audio_tracks": [
+    {
+      "index": 1,
+      "codec": "aac",
+      "sample_rate": 48000,
+      "channels": 2
+    }
+  ],
+  "confidence": {
+    "metadata": 1.0
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "count": 1,
+  "boundaries": [
+    {
+      "id": "scene_01",
+      "start": 0.0,
+      "end": 10.027,
+      "duration": 10.027,
+      "confidence": 0.85
+    }
+  ]
+}

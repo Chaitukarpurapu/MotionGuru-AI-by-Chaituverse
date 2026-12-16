@@ -1,12 +1,50 @@
+# Python & Virtualenvs
 .venv/
 __pycache__/
 *.py[cod]
-.pytest_cache/
 *.egg-info/
+.pytest_cache/
 dist/
 build/
+
+# Node & Next.js
+node_modules/
+apps/web/.next/
+apps/web/out/
+playwright-report/
+test-results/
+
+# Secrets & Local State
+.env
+.env.local
+.env.*.local
+data/
+*.db
+*.sqlite3
+*.json.tmp
+
+# Private User Media & Sound Libraries (never publish to GitHub)
+assets/motionguru-images/
+raw/
+RAW FOOTAGE/
+references/
+REFERENCES/
+done/
+EXPORTS/
+sfx_pack/
+credentials.json
+token.json
 *.mp4
 *.mov
 *.webm
 *.wav
-*.json.tmp
+*.mp3
+*.wma
+*.flac
+*.ogg
+*.m4a
+*.aac
+
+# Keep verified demo fixtures & sample output trackable
+!examples/ai-technology-demo/*.mp4
+!examples/ai-technology-demo/*.wav

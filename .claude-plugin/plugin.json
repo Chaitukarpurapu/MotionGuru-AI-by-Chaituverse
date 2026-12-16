@@ -1,0 +1,25 @@
+{
+  "name": "motionguru-ai-by-chaituverse",
+  "displayName": "MotionGuru AI by Chaituverse",
+  "version": "1.0.0",
+  "description": "Local-first AI video editing skills for Claude Code, Codex, and Antigravity: Tinglish/Hinglish dual-font captions, 3D glossy emojis, 3D motion skills, damped-spring UI loops, pro SFX mixing, and dual-output Google Flow prompts.",
+  "author": {
+    "name": "Chaitanya Kishore Karpurapu (Chaituverse)",
+    "url": "https://github.com/Chaitukarpurapu/MotionGuru-AI-by-Chaituverse"
+  },
+  "repository": "https://github.com/Chaitukarpurapu/MotionGuru-AI-by-Chaituverse",
+  "license": "MIT",
+  "keywords": [
+    "ai-video-editor",
+    "captions",
+    "tinglish",
+    "hinglish",
+    "motion-graphics",
+    "threejs",
+    "3d-emojis",
+    "ffmpeg",
+    "google-flow",
+    "skills"
+  ],
+  "supportUrl": "https://github.com/Chaitukarpurapu/MotionGuru-AI-by-Chaituverse/issues"
+}

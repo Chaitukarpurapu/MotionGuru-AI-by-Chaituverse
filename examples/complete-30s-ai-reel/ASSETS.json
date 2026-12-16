@@ -1,0 +1,116 @@
+{
+  "assets": [
+    {
+      "id": "edge_meta",
+      "component": "EdgeMicroCredit",
+      "type": "motion",
+      "license": "MIT (MotionGuru Procedural / Authorized User Asset)",
+      "attribution_required": false
+    },
+    {
+      "id": "s1_metal",
+      "component": "MetalType3D",
+      "type": "threejs",
+      "license": "MIT (MotionGuru Procedural / Authorized User Asset)",
+      "attribution_required": false
+    },
+    {
+      "id": "s1_mindblown",
+      "component": "ThreeDEmoji",
+      "type": "sticker",
+      "license": "MIT (MotionGuru Procedural / Authorized User Asset)",
+      "attribution_required": false
+    },
+    {
+      "id": "s1_behind_type",
+      "component": "BehindTypeMask",
+      "type": "motion",
+      "license": "MIT (MotionGuru Procedural / Authorized User Asset)",
+      "attribution_required": false
+    },
+    {
+      "id": "s1_eluru_map",
+      "component": "GeoMapPin",
+      "type": "motion",
+      "license": "MIT (MotionGuru Procedural / Authorized User Asset)",
+      "attribution_required": false
+    },
+    {
+      "id": "s1_alt",
+      "component": "AltitudeCounter",
+      "type": "motion",
+      "license": "MIT (MotionGuru Procedural / Authorized User Asset)",
+      "attribution_required": false
+    },
+    {
+      "id": "s2_paper",
+      "component": "PhysicalInsert",
+      "type": "editorial",
+      "license": "MIT (MotionGuru Procedural / Authorized User Asset)",
+      "attribution_required": false
+    },
+    {
+      "id": "s2_rewind",
+      "component": "RewindGlitchCut",
+      "type": "transition",
+      "license": "MIT (MotionGuru Procedural / Authorized User Asset)",
+      "attribution_required": false
+    },
+    {
+      "id": "s2_rack",
+      "component": "RackFocusCard",
+      "type": "motion",
+      "license": "MIT (MotionGuru Procedural / Authorized User Asset)",
+      "attribution_required": false
+    },
+    {
+      "id": "s2_bolt",
+      "component": "ThreeDEmoji",
+      "type": "sticker",
+      "license": "MIT (MotionGuru Procedural / Authorized User Asset)",
+      "attribution_required": false
+    },
+    {
+      "id": "s3_phone",
+      "component": "Phone3D",
+      "type": "threejs",
+      "license": "MIT (MotionGuru Procedural / Authorized User Asset)",
+      "attribution_required": false
+    },
+    {
+      "id": "s3_rocket",
+      "component": "ThreeDEmoji",
+      "type": "sticker",
+      "license": "MIT (MotionGuru Procedural / Authorized User Asset)",
+      "attribution_required": false
+    },
+    {
+      "id": "s3_wave",
+      "component": "AudioWaveformBar",
+      "type": "motion",
+      "license": "MIT (MotionGuru Procedural / Authorized User Asset)",
+      "attribution_required": false
+    },
+    {
+      "id": "s3_cpu",
+      "component": "HudBadge",
+      "type": "motion",
+      "license": "MIT (MotionGuru Procedural / Authorized User Asset)",
+      "attribution_required": false
+    },
+    {
+      "id": "s4_stage3d",
+      "component": "Studio3DStage",
+      "type": "threejs",
+      "license": "MIT (MotionGuru Procedural / Authorized User Asset)",
+      "attribution_required": false
+    },
+    {
+      "id": "s4_cta_card",
+      "component": "SkillCard3D",
+      "type": "threejs",
+      "license": "MIT (MotionGuru Procedural / Authorized User Asset)",
+      "attribution_required": false
+    }
+  ]
+}

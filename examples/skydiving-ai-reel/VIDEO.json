@@ -1,0 +1,104 @@
+{
+  "schema": "video-blueprint/1.0",
+  "video": {
+    "source": "C:\\Users\\ASUS\\.gemini\\antigravity\\brain\\ccfdff42-09d0-4440-9423-036bd1ae4178\\.user_uploaded\\media_1797337405776_fe139935.mp4",
+    "filename": "media_1797337405776_fe139935.mp4",
+    "width": 720,
+    "height": 1280,
+    "aspect_ratio": "9:16",
+    "orientation": "portrait",
+    "fps": 24.0,
+    "duration": 10.0267,
+    "codec": "h264",
+    "bitrate": 3219038,
+    "has_audio": true,
+    "audio_tracks": [
+      {
+        "index": 1,
+        "codec": "aac",
+        "sample_rate": 48000,
+        "channels": 2
+      }
+    ],
+    "confidence": {
+      "metadata": 1.0
+    }
+  },
+  "dna": {
+    "schema": "video-dna/1.0",
+    "measured": {
+      "duration_seconds": 10.0267,
+      "resolution": "720x1280",
+      "aspect_ratio": "9:16",
+      "fps": 24.0,
+      "scene_count": 1,
+      "average_shot_duration_sec": 10.03,
+      "dominant_colors": [
+        "#0C0C0C",
+        "#242424",
+        "#E4CCB4",
+        "#24240C",
+        "#CCCCCC"
+      ],
+      "lighting_profile": "balanced",
+      "speaking_speed_wpm": 162.7,
+      "rms_db": -16.12
+    },
+    "estimated": {
+      "editing_rhythm": "deliberate_cinematic",
+      "visual_density": "medium_clean",
+      "camera_language": "subtle_movement",
+      "motion_intensity": "high",
+      "typography_system": "Sans display headline + readable lower-zone captions",
+      "caption_behavior": "Synchronized active-word emphasis inside 9:16/16:9 safe margins",
+      "transition_pattern": "Hard cuts on sentence boundaries with occasional whoosh bridge",
+      "sound_design_pattern": "Dialogue-first mix with ducked ambient bed and transient UI cues",
+      "story_structure": "Hook -> Context -> Visual Proof -> Takeaway"
+    }
+  },
+  "semantic": {
+    "main_subject": "entha",
+    "keywords": [
+      "entha",
+      "develop",
+      "ayindho",
+      "thelusaa",
+      "nenu",
+      "eluru",
+      "intlo",
+      "koorchoni...",
+      "aakasam",
+      "nunchi",
+      "meetho",
+      "maatlauthunna."
+    ],
+    "entities": [],
+    "emotional_context": "educational_energetic",
+    "story_progression": [
+      {
+        "stage": "hook",
+        "start": 0.0,
+        "end": 3.0,
+        "summary": "AI entha develop ayindho thelusaa? Nenu Eluru lo"
+      },
+      {
+        "stage": "core_explanation",
+        "start": 3.0,
+        "end": 8.02,
+        "summary": "Key concepts & tool explanation"
+      },
+      {
+        "stage": "payoff_cta",
+        "start": 8.02,
+        "end": 10.03,
+        "summary": "lo intlo koorchoni... Aakasam lo nunchi meetho maatlauthunna."
+      }
+    ],
+    "hook": "AI entha develop ayindho thelusaa? Nenu Eluru lo",
+    "educational_value": "Demonstrates spoken concepts with timed visual anchors",
+    "call_to_action": "lo intlo koorchoni... Aakasam lo nunchi meetho maatlauthunna.",
+    "recommended_negative_space": "bottom_right",
+    "creative_opportunities": [],
+    "confidence": 0.86
+  }
+}

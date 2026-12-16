@@ -1,0 +1,21 @@
+{
+  "measured_motion": "subtle_movement",
+  "events": [
+    {
+      "id": "cam_pullout",
+      "preset": "dolly_out",
+      "mode": "source_baked",
+      "start": 2.2,
+      "end": 5.8,
+      "note": "Source single-take pullback CU -> WS"
+    },
+    {
+      "id": "cam_pushin",
+      "preset": "push_in",
+      "mode": "source_baked",
+      "start": 5.8,
+      "end": 8.4,
+      "note": "Source single-take push-in WS -> CU"
+    }
+  ]
+}

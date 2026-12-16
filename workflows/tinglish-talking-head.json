@@ -1,0 +1,12 @@
+{
+  "name": "tinglish_ai_talking_head_recipe",
+  "version": "1.0",
+  "description": "Raw video -> Analyze -> Tinglish Captions -> Creative Director Graphics -> SFX Mix -> Quality Check -> MP4",
+  "steps": [
+    {"id": "1_analyze", "command": "motionguru inspect-media {input} --output analysis/"},
+    {"id": "2_silence_propose", "command": "motionguru analyze {input} --output cuts.json"},
+    {"id": "3_director", "command": "motionguru director {input} --intensity professional --language tinglish --output project.json"},
+    {"id": "4_render", "command": "motionguru autoedit {input} --language tinglish --style cinematic --captions active_word --sfx auto --aspect 9:16 --output {output}"},
+    {"id": "5_qc", "command": "motionguru quality-check {output} --project {output}.project.json"}
+  ]
+}

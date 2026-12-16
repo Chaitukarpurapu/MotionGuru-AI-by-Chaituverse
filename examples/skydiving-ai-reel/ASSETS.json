@@ -1,0 +1,46 @@
+{
+  "assets": [
+    {
+      "id": "hud_hook",
+      "component": "HudBadge",
+      "type": "motion",
+      "license": "MIT (MotionGuru Procedural / Authorized User Asset)",
+      "attribution_required": false
+    },
+    {
+      "id": "wave_hook",
+      "component": "AudioWaveformBar",
+      "type": "motion",
+      "license": "MIT (MotionGuru Procedural / Authorized User Asset)",
+      "attribution_required": false
+    },
+    {
+      "id": "pin_eluru",
+      "component": "LocationPinCard",
+      "type": "motion",
+      "license": "MIT (MotionGuru Procedural / Authorized User Asset)",
+      "attribution_required": false
+    },
+    {
+      "id": "alt_counter",
+      "component": "AltitudeCounter",
+      "type": "motion",
+      "license": "MIT (MotionGuru Procedural / Authorized User Asset)",
+      "attribution_required": false
+    },
+    {
+      "id": "hud_live",
+      "component": "HudBadge",
+      "type": "motion",
+      "license": "MIT (MotionGuru Procedural / Authorized User Asset)",
+      "attribution_required": false
+    },
+    {
+      "id": "wave_live",
+      "component": "AudioWaveformBar",
+      "type": "motion",
+      "license": "MIT (MotionGuru Procedural / Authorized User Asset)",
+      "attribution_required": false
+    }
+  ]
+}

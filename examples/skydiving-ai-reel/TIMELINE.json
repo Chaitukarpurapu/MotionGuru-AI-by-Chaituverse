@@ -1,0 +1,1856 @@
+{
+  "schema_version": "2.0",
+  "id": "proj_1797343700",
+  "name": "Skydiving AI Reel — MotionGuru AI Edit",
+  "created_at": "2026-12-15T14:08:20.688531+00:00",
+  "updated_at": "2026-12-15T14:08:20.689531+00:00",
+  "source_media": [
+    {
+      "id": "src_main",
+      "path": "media_1797337405776_fe139935.mp4"
+    }
+  ],
+  "metadata": {
+    "width": 720,
+    "height": 1280,
+    "fps": 24,
+    "duration": 10.0,
+    "aspect": "9:16",
+    "performance_mode": "balanced"
+  },
+  "transcript": {
+    "language": "tinglish",
+    "source": "provided",
+    "word_count": 15,
+    "text": "AI entha develop ayindho thelusaa? Nenu Eluru lo intlo koorchoni... Aakasam lo nunchi meetho maatlauthunna.",
+    "sentences": [
+      {
+        "id": "sent_01",
+        "start": 0.6,
+        "end": 2.38,
+        "text": "AI entha develop ayindho thelusaa?",
+        "word_count": 5
+      },
+      {
+        "id": "sent_02",
+        "start": 3.4,
+        "end": 5.05,
+        "text": "Nenu Eluru lo intlo koorchoni...",
+        "word_count": 5
+      },
+      {
+        "id": "sent_03",
+        "start": 6.15,
+        "end": 8.8,
+        "text": "Aakasam lo nunchi meetho maatlauthunna.",
+        "word_count": 5
+      }
+    ],
+    "words": [
+      {
+        "w": "AI",
+        "s": 0.6,
+        "e": 0.9
+      },
+      {
+        "w": "entha",
+        "s": 0.9,
+        "e": 1.2
+      },
+      {
+        "w": "develop",
+        "s": 1.2,
+        "e": 1.65
+      },
+      {
+        "w": "ayindho",
+        "s": 1.65,
+        "e": 2.0
+      },
+      {
+        "w": "thelusaa?",
+        "s": 2.0,
+        "e": 2.38
+      },
+      {
+        "w": "Nenu",
+        "s": 3.4,
+        "e": 3.72
+      },
+      {
+        "w": "Eluru",
+        "s": 3.72,
+        "e": 4.02
+      },
+      {
+        "w": "lo",
+        "s": 4.02,
+        "e": 4.22
+      },
+      {
+        "w": "intlo",
+        "s": 4.22,
+        "e": 4.55
+      },
+      {
+        "w": "koorchoni...",
+        "s": 4.55,
+        "e": 5.05
+      },
+      {
+        "w": "Aakasam",
+        "s": 6.15,
+        "e": 6.65
+      },
+      {
+        "w": "lo",
+        "s": 6.65,
+        "e": 6.85
+      },
+      {
+        "w": "nunchi",
+        "s": 6.85,
+        "e": 7.25
+      },
+      {
+        "w": "meetho",
+        "s": 7.8,
+        "e": 8.15
+      },
+      {
+        "w": "maatlauthunna.",
+        "s": 8.15,
+        "e": 8.8
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "scene_01",
+      "start": 0.0,
+      "end": 10.027,
+      "duration": 10.027,
+      "confidence": 0.85
+    }
+  ],
+  "tracks": {
+    "video": [
+      {
+        "id": "v_main",
+        "source": "src_main",
+        "start": 0.0,
+        "end": 10.0
+      }
+    ],
+    "audio": [
+      {
+        "id": "a_voice",
+        "source": "src_main",
+        "volume": 1.0,
+        "muted": false
+      }
+    ],
+    "captions": {
+      "style": "active_word",
+      "language": "tinglish",
+      "y": 0.78,
+      "safe_zone": true,
+      "keywords": [
+        "AI",
+        "develop",
+        "Eluru",
+        "Aakasam"
+      ],
+      "segments": [
+        {
+          "start": 0.55,
+          "end": 2.42,
+          "text": "AI entha develop ayindho thelusaa?",
+          "words": [
+            {
+              "w": "AI",
+              "s": 0.6,
+              "e": 0.9
+            },
+            {
+              "w": "entha",
+              "s": 0.9,
+              "e": 1.2
+            },
+            {
+              "w": "develop",
+              "s": 1.2,
+              "e": 1.65
+            },
+            {
+              "w": "ayindho",
+              "s": 1.65,
+              "e": 2.0
+            },
+            {
+              "w": "thelusaa?",
+              "s": 2.0,
+              "e": 2.38
+            }
+          ]
+        },
+        {
+          "start": 3.35,
+          "end": 5.1,
+          "text": "Nenu Eluru lo intlo koorchoni...",
+          "words": [
+            {
+              "w": "Nenu",
+              "s": 3.4,
+              "e": 3.72
+            },
+            {
+              "w": "Eluru",
+              "s": 3.72,
+              "e": 4.02
+            },
+            {
+              "w": "lo",
+              "s": 4.02,
+              "e": 4.22
+            },
+            {
+              "w": "intlo",
+              "s": 4.22,
+              "e": 4.55
+            },
+            {
+              "w": "koorchoni...",
+              "s": 4.55,
+              "e": 5.05
+            }
+          ]
+        },
+        {
+          "start": 6.1,
+          "end": 7.3,
+          "text": "Aakasam lo nunchi",
+          "words": [
+            {
+              "w": "Aakasam",
+              "s": 6.15,
+              "e": 6.65
+            },
+            {
+              "w": "lo",
+              "s": 6.65,
+              "e": 6.85
+            },
+            {
+              "w": "nunchi",
+              "s": 6.85,
+              "e": 7.25
+            }
+          ]
+        },
+        {
+          "start": 7.75,
+          "end": 8.95,
+          "text": "meetho maatlauthunna.",
+          "words": [
+            {
+              "w": "meetho",
+              "s": 7.8,
+              "e": 8.15
+            },
+            {
+              "w": "maatlauthunna.",
+              "s": 8.15,
+              "e": 8.8
+            }
+          ]
+        }
+      ]
+    },
+    "motion_layers": [
+      {
+        "id": "hud_hook",
+        "type": "motion",
+        "component": "HudBadge",
+        "kicker": "CHAITUVERSE // REEL LAB",
+        "title": "AI REALITY CHECK",
+        "start": 0.4,
+        "end": 2.35,
+        "position": {
+          "x": 0.5,
+          "y": 0.085
+        },
+        "accent": "#38BDF8",
+        "depth": "safe_top_zone",
+        "sound": {
+          "asset": "pop",
+          "offset": 0.05
+        }
+      },
+      {
+        "id": "wave_hook",
+        "type": "motion",
+        "component": "AudioWaveformBar",
+        "start": 0.5,
+        "end": 2.35,
+        "position": {
+          "x": 0.5,
+          "y": 0.14
+        },
+        "accent": "#38BDF8",
+        "depth": "safe_top_zone"
+      },
+      {
+        "id": "pin_eluru",
+        "type": "motion",
+        "component": "LocationPinCard",
+        "kicker": "GPS ORIGIN",
+        "title": "Eluru, AP (At Home)",
+        "start": 2.55,
+        "end": 5.75,
+        "position": {
+          "x": 0.3,
+          "y": 0.095
+        },
+        "accent": "#F59E0B",
+        "depth": "safe_sky_left",
+        "sound": {
+          "asset": "notification",
+          "offset": 0.2
+        }
+      },
+      {
+        "id": "alt_counter",
+        "type": "motion",
+        "component": "AltitudeCounter",
+        "title": "LIVE ALTITUDE",
+        "from_val": 0,
+        "to_val": 12400,
+        "unit": "FT",
+        "start": 2.55,
+        "end": 5.75,
+        "position": {
+          "x": 0.74,
+          "y": 0.115
+        },
+        "accent": "#8B5CF6",
+        "depth": "safe_sky_right"
+      },
+      {
+        "id": "hud_live",
+        "type": "motion",
+        "component": "HudBadge",
+        "kicker": "MOTIONGURU AI",
+        "title": "LIVE FROM THE SKY",
+        "start": 5.95,
+        "end": 9.65,
+        "position": {
+          "x": 0.5,
+          "y": 0.085
+        },
+        "accent": "#38BDF8",
+        "depth": "safe_top_zone"
+      },
+      {
+        "id": "wave_live",
+        "type": "motion",
+        "component": "AudioWaveformBar",
+        "start": 6.1,
+        "end": 9.45,
+        "position": {
+          "x": 0.5,
+          "y": 0.14
+        },
+        "accent": "#8B5CF6",
+        "depth": "safe_top_zone"
+      }
+    ],
+    "camera_events": [
+      {
+        "id": "cam_pullout",
+        "preset": "dolly_out",
+        "mode": "source_baked",
+        "start": 2.2,
+        "end": 5.8,
+        "note": "Source single-take pullback CU -> WS"
+      },
+      {
+        "id": "cam_pushin",
+        "preset": "push_in",
+        "mode": "source_baked",
+        "start": 5.8,
+        "end": 8.4,
+        "note": "Source single-take push-in WS -> CU"
+      }
+    ],
+    "transitions": [],
+    "sfx_events": [
+      {
+        "asset": "SFX Rensei uses the most/Granular, Button, Select (22).wav",
+        "fallback": "click",
+        "time": 0.4,
+        "volume": 0.28
+      },
+      {
+        "asset": "UI 2/wooshes/Whoosh Impact.wav",
+        "fallback": "cinematic_hit",
+        "time": 2.15,
+        "trim": 1.45,
+        "fade_out": 0.55,
+        "volume": 0.36
+      },
+      {
+        "asset": "SFX Rensei uses the most/Sliding Count Audio Extracted.wav",
+        "fallback": "mechanical",
+        "time": 2.62,
+        "volume": 0.45
+      },
+      {
+        "asset": "SFX Pack/Whoosh/ES_Whoosh_Reverse_3_-_SFX_Producer.mp3",
+        "fallback": "reverse_whoosh",
+        "time": 4.85,
+        "trim": 1.25,
+        "fade_in": 0.25,
+        "fade_out": 0.18,
+        "volume": 0.42
+      },
+      {
+        "asset": "SFX Rensei uses the most/Granular, Button, Select (22).wav",
+        "fallback": "click",
+        "time": 5.92,
+        "volume": 0.24
+      },
+      {
+        "asset": "SFX Pack/Whoosh/ES_Whip_Whoosh_Swoosh_1_-_SFX_Producer.mp3",
+        "fallback": "whoosh",
+        "time": 5.95,
+        "volume": 0.42
+      },
+      {
+        "asset": "SFX Rensei uses the most/Impact, Sub, Drop.wav",
+        "fallback": "sub_drop",
+        "time": 7.62,
+        "trim": 1.15,
+        "fade_out": 0.55,
+        "volume": 0.24
+      },
+      {
+        "asset": "UI/Sparkle.mp3",
+        "fallback": "logo_reveal",
+        "time": 8.85,
+        "trim": 1.1,
+        "fade_out": 0.4,
+        "volume": 0.55
+      }
+    ],
+    "music": null
+  },
+  "keyframes": {},
+  "assets": [],
+  "brand": {
+    "id": "chaituverse",
+    "name": "CHAITUVERSE",
+    "accent": "#8B5CF6",
+    "secondary": "#38BDF8",
+    "font_head": "Poppins",
+    "font_body": "Inter"
+  },
+  "export_settings": {
+    "preset": "instagram_reels",
+    "format": "mp4",
+    "resolution": "720x1280",
+    "fps": 24,
+    "loudness_lufs": -14.0,
+    "keep_original_voice": true
+  },
+  "locks": {
+    "scenes": [],
+    "layers": []
+  },
+  "edit_history": {
+    "cursor": -1,
+    "undo_stack": [
+      {
+        "label": "Add layer",
+        "timestamp": "2026-12-15T14:08:20.688531+00:00",
+        "tracks": {
+          "video": [
+            {
+              "id": "v_main",
+              "source": "src_main",
+              "start": 0.0,
+              "end": 10.0
+            }
+          ],
+          "audio": [
+            {
+              "id": "a_voice",
+              "source": "src_main",
+              "volume": 1.0,
+              "muted": false
+            }
+          ],
+          "captions": {
+            "style": "active_word",
+            "language": "tinglish",
+            "y": 0.78,
+            "safe_zone": true,
+            "keywords": [
+              "AI",
+              "develop",
+              "Eluru",
+              "Aakasam"
+            ],
+            "segments": [
+              {
+                "start": 0.55,
+                "end": 2.42,
+                "text": "AI entha develop ayindho thelusaa?",
+                "words": [
+                  {
+                    "w": "AI",
+                    "s": 0.6,
+                    "e": 0.9
+                  },
+                  {
+                    "w": "entha",
+                    "s": 0.9,
+                    "e": 1.2
+                  },
+                  {
+                    "w": "develop",
+                    "s": 1.2,
+                    "e": 1.65
+                  },
+                  {
+                    "w": "ayindho",
+                    "s": 1.65,
+                    "e": 2.0
+                  },
+                  {
+                    "w": "thelusaa?",
+                    "s": 2.0,
+                    "e": 2.38
+                  }
+                ]
+              },
+              {
+                "start": 3.35,
+                "end": 5.1,
+                "text": "Nenu Eluru lo intlo koorchoni...",
+                "words": [
+                  {
+                    "w": "Nenu",
+                    "s": 3.4,
+                    "e": 3.72
+                  },
+                  {
+                    "w": "Eluru",
+                    "s": 3.72,
+                    "e": 4.02
+                  },
+                  {
+                    "w": "lo",
+                    "s": 4.02,
+                    "e": 4.22
+                  },
+                  {
+                    "w": "intlo",
+                    "s": 4.22,
+                    "e": 4.55
+                  },
+                  {
+                    "w": "koorchoni...",
+                    "s": 4.55,
+                    "e": 5.05
+                  }
+                ]
+              },
+              {
+                "start": 6.1,
+                "end": 7.3,
+                "text": "Aakasam lo nunchi",
+                "words": [
+                  {
+                    "w": "Aakasam",
+                    "s": 6.15,
+                    "e": 6.65
+                  },
+                  {
+                    "w": "lo",
+                    "s": 6.65,
+                    "e": 6.85
+                  },
+                  {
+                    "w": "nunchi",
+                    "s": 6.85,
+                    "e": 7.25
+                  }
+                ]
+              },
+              {
+                "start": 7.75,
+                "end": 8.95,
+                "text": "meetho maatlauthunna.",
+                "words": [
+                  {
+                    "w": "meetho",
+                    "s": 7.8,
+                    "e": 8.15
+                  },
+                  {
+                    "w": "maatlauthunna.",
+                    "s": 8.15,
+                    "e": 8.8
+                  }
+                ]
+              }
+            ]
+          },
+          "motion_layers": [],
+          "camera_events": [
+            {
+              "id": "cam_pullout",
+              "preset": "dolly_out",
+              "mode": "source_baked",
+              "start": 2.2,
+              "end": 5.8,
+              "note": "Source single-take pullback CU -> WS"
+            },
+            {
+              "id": "cam_pushin",
+              "preset": "push_in",
+              "mode": "source_baked",
+              "start": 5.8,
+              "end": 8.4,
+              "note": "Source single-take push-in WS -> CU"
+            }
+          ],
+          "transitions": [],
+          "sfx_events": [],
+          "music": null
+        },
+        "scenes": [
+          {
+            "id": "scene_01",
+            "start": 0.0,
+            "end": 10.027,
+            "duration": 10.027,
+            "confidence": 0.85
+          }
+        ],
+        "keyframes": {},
+        "brand": {
+          "id": "chaituverse",
+          "name": "CHAITUVERSE",
+          "accent": "#8B5CF6",
+          "secondary": "#38BDF8",
+          "font_head": "Poppins",
+          "font_body": "Inter"
+        },
+        "export_settings": {
+          "preset": "instagram_reels",
+          "format": "mp4",
+          "resolution": "720x1280",
+          "fps": 24,
+          "loudness_lufs": -14.0,
+          "keep_original_voice": true
+        }
+      },
+      {
+        "label": "Add layer",
+        "timestamp": "2026-12-15T14:08:20.688531+00:00",
+        "tracks": {
+          "video": [
+            {
+              "id": "v_main",
+              "source": "src_main",
+              "start": 0.0,
+              "end": 10.0
+            }
+          ],
+          "audio": [
+            {
+              "id": "a_voice",
+              "source": "src_main",
+              "volume": 1.0,
+              "muted": false
+            }
+          ],
+          "captions": {
+            "style": "active_word",
+            "language": "tinglish",
+            "y": 0.78,
+            "safe_zone": true,
+            "keywords": [
+              "AI",
+              "develop",
+              "Eluru",
+              "Aakasam"
+            ],
+            "segments": [
+              {
+                "start": 0.55,
+                "end": 2.42,
+                "text": "AI entha develop ayindho thelusaa?",
+                "words": [
+                  {
+                    "w": "AI",
+                    "s": 0.6,
+                    "e": 0.9
+                  },
+                  {
+                    "w": "entha",
+                    "s": 0.9,
+                    "e": 1.2
+                  },
+                  {
+                    "w": "develop",
+                    "s": 1.2,
+                    "e": 1.65
+                  },
+                  {
+                    "w": "ayindho",
+                    "s": 1.65,
+                    "e": 2.0
+                  },
+                  {
+                    "w": "thelusaa?",
+                    "s": 2.0,
+                    "e": 2.38
+                  }
+                ]
+              },
+              {
+                "start": 3.35,
+                "end": 5.1,
+                "text": "Nenu Eluru lo intlo koorchoni...",
+                "words": [
+                  {
+                    "w": "Nenu",
+                    "s": 3.4,
+                    "e": 3.72
+                  },
+                  {
+                    "w": "Eluru",
+                    "s": 3.72,
+                    "e": 4.02
+                  },
+                  {
+                    "w": "lo",
+                    "s": 4.02,
+                    "e": 4.22
+                  },
+                  {
+                    "w": "intlo",
+                    "s": 4.22,
+                    "e": 4.55
+                  },
+                  {
+                    "w": "koorchoni...",
+                    "s": 4.55,
+                    "e": 5.05
+                  }
+                ]
+              },
+              {
+                "start": 6.1,
+                "end": 7.3,
+                "text": "Aakasam lo nunchi",
+                "words": [
+                  {
+                    "w": "Aakasam",
+                    "s": 6.15,
+                    "e": 6.65
+                  },
+                  {
+                    "w": "lo",
+                    "s": 6.65,
+                    "e": 6.85
+                  },
+                  {
+                    "w": "nunchi",
+                    "s": 6.85,
+                    "e": 7.25
+                  }
+                ]
+              },
+              {
+                "start": 7.75,
+                "end": 8.95,
+                "text": "meetho maatlauthunna.",
+                "words": [
+                  {
+                    "w": "meetho",
+                    "s": 7.8,
+                    "e": 8.15
+                  },
+                  {
+                    "w": "maatlauthunna.",
+                    "s": 8.15,
+                    "e": 8.8
+                  }
+                ]
+              }
+            ]
+          },
+          "motion_layers": [
+            {
+              "id": "hud_hook",
+              "type": "motion",
+              "component": "HudBadge",
+              "kicker": "CHAITUVERSE // REEL LAB",
+              "title": "AI REALITY CHECK",
+              "start": 0.4,
+              "end": 2.35,
+              "position": {
+                "x": 0.5,
+                "y": 0.085
+              },
+              "accent": "#38BDF8",
+              "depth": "safe_top_zone",
+              "sound": {
+                "asset": "pop",
+                "offset": 0.05
+              }
+            }
+          ],
+          "camera_events": [
+            {
+              "id": "cam_pullout",
+              "preset": "dolly_out",
+              "mode": "source_baked",
+              "start": 2.2,
+              "end": 5.8,
+              "note": "Source single-take pullback CU -> WS"
+            },
+            {
+              "id": "cam_pushin",
+              "preset": "push_in",
+              "mode": "source_baked",
+              "start": 5.8,
+              "end": 8.4,
+              "note": "Source single-take push-in WS -> CU"
+            }
+          ],
+          "transitions": [],
+          "sfx_events": [],
+          "music": null
+        },
+        "scenes": [
+          {
+            "id": "scene_01",
+            "start": 0.0,
+            "end": 10.027,
+            "duration": 10.027,
+            "confidence": 0.85
+          }
+        ],
+        "keyframes": {},
+        "brand": {
+          "id": "chaituverse",
+          "name": "CHAITUVERSE",
+          "accent": "#8B5CF6",
+          "secondary": "#38BDF8",
+          "font_head": "Poppins",
+          "font_body": "Inter"
+        },
+        "export_settings": {
+          "preset": "instagram_reels",
+          "format": "mp4",
+          "resolution": "720x1280",
+          "fps": 24,
+          "loudness_lufs": -14.0,
+          "keep_original_voice": true
+        }
+      },
+      {
+        "label": "Add layer",
+        "timestamp": "2026-12-15T14:08:20.688531+00:00",
+        "tracks": {
+          "video": [
+            {
+              "id": "v_main",
+              "source": "src_main",
+              "start": 0.0,
+              "end": 10.0
+            }
+          ],
+          "audio": [
+            {
+              "id": "a_voice",
+              "source": "src_main",
+              "volume": 1.0,
+              "muted": false
+            }
+          ],
+          "captions": {
+            "style": "active_word",
+            "language": "tinglish",
+            "y": 0.78,
+            "safe_zone": true,
+            "keywords": [
+              "AI",
+              "develop",
+              "Eluru",
+              "Aakasam"
+            ],
+            "segments": [
+              {
+                "start": 0.55,
+                "end": 2.42,
+                "text": "AI entha develop ayindho thelusaa?",
+                "words": [
+                  {
+                    "w": "AI",
+                    "s": 0.6,
+                    "e": 0.9
+                  },
+                  {
+                    "w": "entha",
+                    "s": 0.9,
+                    "e": 1.2
+                  },
+                  {
+                    "w": "develop",
+                    "s": 1.2,
+                    "e": 1.65
+                  },
+                  {
+                    "w": "ayindho",
+                    "s": 1.65,
+                    "e": 2.0
+                  },
+                  {
+                    "w": "thelusaa?",
+                    "s": 2.0,
+                    "e": 2.38
+                  }
+                ]
+              },
+              {
+                "start": 3.35,
+                "end": 5.1,
+                "text": "Nenu Eluru lo intlo koorchoni...",
+                "words": [
+                  {
+                    "w": "Nenu",
+                    "s": 3.4,
+                    "e": 3.72
+                  },
+                  {
+                    "w": "Eluru",
+                    "s": 3.72,
+                    "e": 4.02
+                  },
+                  {
+                    "w": "lo",
+                    "s": 4.02,
+                    "e": 4.22
+                  },
+                  {
+                    "w": "intlo",
+                    "s": 4.22,
+                    "e": 4.55
+                  },
+                  {
+                    "w": "koorchoni...",
+                    "s": 4.55,
+                    "e": 5.05
+                  }
+                ]
+              },
+              {
+                "start": 6.1,
+                "end": 7.3,
+                "text": "Aakasam lo nunchi",
+                "words": [
+                  {
+                    "w": "Aakasam",
+                    "s": 6.15,
+                    "e": 6.65
+                  },
+                  {
+                    "w": "lo",
+                    "s": 6.65,
+                    "e": 6.85
+                  },
+                  {
+                    "w": "nunchi",
+                    "s": 6.85,
+                    "e": 7.25
+                  }
+                ]
+              },
+              {
+                "start": 7.75,
+                "end": 8.95,
+                "text": "meetho maatlauthunna.",
+                "words": [
+                  {
+                    "w": "meetho",
+                    "s": 7.8,
+                    "e": 8.15
+                  },
+                  {
+                    "w": "maatlauthunna.",
+                    "s": 8.15,
+                    "e": 8.8
+                  }
+                ]
+              }
+            ]
+          },
+          "motion_layers": [
+            {
+              "id": "hud_hook",
+              "type": "motion",
+              "component": "HudBadge",
+              "kicker": "CHAITUVERSE // REEL LAB",
+              "title": "AI REALITY CHECK",
+              "start": 0.4,
+              "end": 2.35,
+              "position": {
+                "x": 0.5,
+                "y": 0.085
+              },
+              "accent": "#38BDF8",
+              "depth": "safe_top_zone",
+              "sound": {
+                "asset": "pop",
+                "offset": 0.05
+              }
+            },
+            {
+              "id": "wave_hook",
+              "type": "motion",
+              "component": "AudioWaveformBar",
+              "start": 0.5,
+              "end": 2.35,
+              "position": {
+                "x": 0.5,
+                "y": 0.14
+              },
+              "accent": "#38BDF8",
+              "depth": "safe_top_zone"
+            }
+          ],
+          "camera_events": [
+            {
+              "id": "cam_pullout",
+              "preset": "dolly_out",
+              "mode": "source_baked",
+              "start": 2.2,
+              "end": 5.8,
+              "note": "Source single-take pullback CU -> WS"
+            },
+            {
+              "id": "cam_pushin",
+              "preset": "push_in",
+              "mode": "source_baked",
+              "start": 5.8,
+              "end": 8.4,
+              "note": "Source single-take push-in WS -> CU"
+            }
+          ],
+          "transitions": [],
+          "sfx_events": [],
+          "music": null
+        },
+        "scenes": [
+          {
+            "id": "scene_01",
+            "start": 0.0,
+            "end": 10.027,
+            "duration": 10.027,
+            "confidence": 0.85
+          }
+        ],
+        "keyframes": {},
+        "brand": {
+          "id": "chaituverse",
+          "name": "CHAITUVERSE",
+          "accent": "#8B5CF6",
+          "secondary": "#38BDF8",
+          "font_head": "Poppins",
+          "font_body": "Inter"
+        },
+        "export_settings": {
+          "preset": "instagram_reels",
+          "format": "mp4",
+          "resolution": "720x1280",
+          "fps": 24,
+          "loudness_lufs": -14.0,
+          "keep_original_voice": true
+        }
+      },
+      {
+        "label": "Add layer",
+        "timestamp": "2026-12-15T14:08:20.689531+00:00",
+        "tracks": {
+          "video": [
+            {
+              "id": "v_main",
+              "source": "src_main",
+              "start": 0.0,
+              "end": 10.0
+            }
+          ],
+          "audio": [
+            {
+              "id": "a_voice",
+              "source": "src_main",
+              "volume": 1.0,
+              "muted": false
+            }
+          ],
+          "captions": {
+            "style": "active_word",
+            "language": "tinglish",
+            "y": 0.78,
+            "safe_zone": true,
+            "keywords": [
+              "AI",
+              "develop",
+              "Eluru",
+              "Aakasam"
+            ],
+            "segments": [
+              {
+                "start": 0.55,
+                "end": 2.42,
+                "text": "AI entha develop ayindho thelusaa?",
+                "words": [
+                  {
+                    "w": "AI",
+                    "s": 0.6,
+                    "e": 0.9
+                  },
+                  {
+                    "w": "entha",
+                    "s": 0.9,
+                    "e": 1.2
+                  },
+                  {
+                    "w": "develop",
+                    "s": 1.2,
+                    "e": 1.65
+                  },
+                  {
+                    "w": "ayindho",
+                    "s": 1.65,
+                    "e": 2.0
+                  },
+                  {
+                    "w": "thelusaa?",
+                    "s": 2.0,
+                    "e": 2.38
+                  }
+                ]
+              },
+              {
+                "start": 3.35,
+                "end": 5.1,
+                "text": "Nenu Eluru lo intlo koorchoni...",
+                "words": [
+                  {
+                    "w": "Nenu",
+                    "s": 3.4,
+                    "e": 3.72
+                  },
+                  {
+                    "w": "Eluru",
+                    "s": 3.72,
+                    "e": 4.02
+                  },
+                  {
+                    "w": "lo",
+                    "s": 4.02,
+                    "e": 4.22
+                  },
+                  {
+                    "w": "intlo",
+                    "s": 4.22,
+                    "e": 4.55
+                  },
+                  {
+                    "w": "koorchoni...",
+                    "s": 4.55,
+                    "e": 5.05
+                  }
+                ]
+              },
+              {
+                "start": 6.1,
+                "end": 7.3,
+                "text": "Aakasam lo nunchi",
+                "words": [
+                  {
+                    "w": "Aakasam",
+                    "s": 6.15,
+                    "e": 6.65
+                  },
+                  {
+                    "w": "lo",
+                    "s": 6.65,
+                    "e": 6.85
+                  },
+                  {
+                    "w": "nunchi",
+                    "s": 6.85,
+                    "e": 7.25
+                  }
+                ]
+              },
+              {
+                "start": 7.75,
+                "end": 8.95,
+                "text": "meetho maatlauthunna.",
+                "words": [
+                  {
+                    "w": "meetho",
+                    "s": 7.8,
+                    "e": 8.15
+                  },
+                  {
+                    "w": "maatlauthunna.",
+                    "s": 8.15,
+                    "e": 8.8
+                  }
+                ]
+              }
+            ]
+          },
+          "motion_layers": [
+            {
+              "id": "hud_hook",
+              "type": "motion",
+              "component": "HudBadge",
+              "kicker": "CHAITUVERSE // REEL LAB",
+              "title": "AI REALITY CHECK",
+              "start": 0.4,
+              "end": 2.35,
+              "position": {
+                "x": 0.5,
+                "y": 0.085
+              },
+              "accent": "#38BDF8",
+              "depth": "safe_top_zone",
+              "sound": {
+                "asset": "pop",
+                "offset": 0.05
+              }
+            },
+            {
+              "id": "wave_hook",
+              "type": "motion",
+              "component": "AudioWaveformBar",
+              "start": 0.5,
+              "end": 2.35,
+              "position": {
+                "x": 0.5,
+                "y": 0.14
+              },
+              "accent": "#38BDF8",
+              "depth": "safe_top_zone"
+            },
+            {
+              "id": "pin_eluru",
+              "type": "motion",
+              "component": "LocationPinCard",
+              "kicker": "GPS ORIGIN",
+              "title": "Eluru, AP (At Home)",
+              "start": 2.55,
+              "end": 5.75,
+              "position": {
+                "x": 0.3,
+                "y": 0.095
+              },
+              "accent": "#F59E0B",
+              "depth": "safe_sky_left",
+              "sound": {
+                "asset": "notification",
+                "offset": 0.2
+              }
+            }
+          ],
+          "camera_events": [
+            {
+              "id": "cam_pullout",
+              "preset": "dolly_out",
+              "mode": "source_baked",
+              "start": 2.2,
+              "end": 5.8,
+              "note": "Source single-take pullback CU -> WS"
+            },
+            {
+              "id": "cam_pushin",
+              "preset": "push_in",
+              "mode": "source_baked",
+              "start": 5.8,
+              "end": 8.4,
+              "note": "Source single-take push-in WS -> CU"
+            }
+          ],
+          "transitions": [],
+          "sfx_events": [],
+          "music": null
+        },
+        "scenes": [
+          {
+            "id": "scene_01",
+            "start": 0.0,
+            "end": 10.027,
+            "duration": 10.027,
+            "confidence": 0.85
+          }
+        ],
+        "keyframes": {},
+        "brand": {
+          "id": "chaituverse",
+          "name": "CHAITUVERSE",
+          "accent": "#8B5CF6",
+          "secondary": "#38BDF8",
+          "font_head": "Poppins",
+          "font_body": "Inter"
+        },
+        "export_settings": {
+          "preset": "instagram_reels",
+          "format": "mp4",
+          "resolution": "720x1280",
+          "fps": 24,
+          "loudness_lufs": -14.0,
+          "keep_original_voice": true
+        }
+      },
+      {
+        "label": "Add layer",
+        "timestamp": "2026-12-15T14:08:20.689531+00:00",
+        "tracks": {
+          "video": [
+            {
+              "id": "v_main",
+              "source": "src_main",
+              "start": 0.0,
+              "end": 10.0
+            }
+          ],
+          "audio": [
+            {
+              "id": "a_voice",
+              "source": "src_main",
+              "volume": 1.0,
+              "muted": false
+            }
+          ],
+          "captions": {
+            "style": "active_word",
+            "language": "tinglish",
+            "y": 0.78,
+            "safe_zone": true,
+            "keywords": [
+              "AI",
+              "develop",
+              "Eluru",
+              "Aakasam"
+            ],
+            "segments": [
+              {
+                "start": 0.55,
+                "end": 2.42,
+                "text": "AI entha develop ayindho thelusaa?",
+                "words": [
+                  {
+                    "w": "AI",
+                    "s": 0.6,
+                    "e": 0.9
+                  },
+                  {
+                    "w": "entha",
+                    "s": 0.9,
+                    "e": 1.2
+                  },
+                  {
+                    "w": "develop",
+                    "s": 1.2,
+                    "e": 1.65
+                  },
+                  {
+                    "w": "ayindho",
+                    "s": 1.65,
+                    "e": 2.0
+                  },
+                  {
+                    "w": "thelusaa?",
+                    "s": 2.0,
+                    "e": 2.38
+                  }
+                ]
+              },
+              {
+                "start": 3.35,
+                "end": 5.1,
+                "text": "Nenu Eluru lo intlo koorchoni...",
+                "words": [
+                  {
+                    "w": "Nenu",
+                    "s": 3.4,
+                    "e": 3.72
+                  },
+                  {
+                    "w": "Eluru",
+                    "s": 3.72,
+                    "e": 4.02
+                  },
+                  {
+                    "w": "lo",
+                    "s": 4.02,
+                    "e": 4.22
+                  },
+                  {
+                    "w": "intlo",
+                    "s": 4.22,
+                    "e": 4.55
+                  },
+                  {
+                    "w": "koorchoni...",
+                    "s": 4.55,
+                    "e": 5.05
+                  }
+                ]
+              },
+              {
+                "start": 6.1,
+                "end": 7.3,
+                "text": "Aakasam lo nunchi",
+                "words": [
+                  {
+                    "w": "Aakasam",
+                    "s": 6.15,
+                    "e": 6.65
+                  },
+                  {
+                    "w": "lo",
+                    "s": 6.65,
+                    "e": 6.85
+                  },
+                  {
+                    "w": "nunchi",
+                    "s": 6.85,
+                    "e": 7.25
+                  }
+                ]
+              },
+              {
+                "start": 7.75,
+                "end": 8.95,
+                "text": "meetho maatlauthunna.",
+                "words": [
+                  {
+                    "w": "meetho",
+                    "s": 7.8,
+                    "e": 8.15
+                  },
+                  {
+                    "w": "maatlauthunna.",
+                    "s": 8.15,
+                    "e": 8.8
+                  }
+                ]
+              }
+            ]
+          },
+          "motion_layers": [
+            {
+              "id": "hud_hook",
+              "type": "motion",
+              "component": "HudBadge",
+              "kicker": "CHAITUVERSE // REEL LAB",
+              "title": "AI REALITY CHECK",
+              "start": 0.4,
+              "end": 2.35,
+              "position": {
+                "x": 0.5,
+                "y": 0.085
+              },
+              "accent": "#38BDF8",
+              "depth": "safe_top_zone",
+              "sound": {
+                "asset": "pop",
+                "offset": 0.05
+              }
+            },
+            {
+              "id": "wave_hook",
+              "type": "motion",
+              "component": "AudioWaveformBar",
+              "start": 0.5,
+              "end": 2.35,
+              "position": {
+                "x": 0.5,
+                "y": 0.14
+              },
+              "accent": "#38BDF8",
+              "depth": "safe_top_zone"
+            },
+            {
+              "id": "pin_eluru",
+              "type": "motion",
+              "component": "LocationPinCard",
+              "kicker": "GPS ORIGIN",
+              "title": "Eluru, AP (At Home)",
+              "start": 2.55,
+              "end": 5.75,
+              "position": {
+                "x": 0.3,
+                "y": 0.095
+              },
+              "accent": "#F59E0B",
+              "depth": "safe_sky_left",
+              "sound": {
+                "asset": "notification",
+                "offset": 0.2
+              }
+            },
+            {
+              "id": "alt_counter",
+              "type": "motion",
+              "component": "AltitudeCounter",
+              "title": "LIVE ALTITUDE",
+              "from_val": 0,
+              "to_val": 12400,
+              "unit": "FT",
+              "start": 2.55,
+              "end": 5.75,
+              "position": {
+                "x": 0.74,
+                "y": 0.115
+              },
+              "accent": "#8B5CF6",
+              "depth": "safe_sky_right"
+            }
+          ],
+          "camera_events": [
+            {
+              "id": "cam_pullout",
+              "preset": "dolly_out",
+              "mode": "source_baked",
+              "start": 2.2,
+              "end": 5.8,
+              "note": "Source single-take pullback CU -> WS"
+            },
+            {
+              "id": "cam_pushin",
+              "preset": "push_in",
+              "mode": "source_baked",
+              "start": 5.8,
+              "end": 8.4,
+              "note": "Source single-take push-in WS -> CU"
+            }
+          ],
+          "transitions": [],
+          "sfx_events": [],
+          "music": null
+        },
+        "scenes": [
+          {
+            "id": "scene_01",
+            "start": 0.0,
+            "end": 10.027,
+            "duration": 10.027,
+            "confidence": 0.85
+          }
+        ],
+        "keyframes": {},
+        "brand": {
+          "id": "chaituverse",
+          "name": "CHAITUVERSE",
+          "accent": "#8B5CF6",
+          "secondary": "#38BDF8",
+          "font_head": "Poppins",
+          "font_body": "Inter"
+        },
+        "export_settings": {
+          "preset": "instagram_reels",
+          "format": "mp4",
+          "resolution": "720x1280",
+          "fps": 24,
+          "loudness_lufs": -14.0,
+          "keep_original_voice": true
+        }
+      },
+      {
+        "label": "Add layer",
+        "timestamp": "2026-12-15T14:08:20.689531+00:00",
+        "tracks": {
+          "video": [
+            {
+              "id": "v_main",
+              "source": "src_main",
+              "start": 0.0,
+              "end": 10.0
+            }
+          ],
+          "audio": [
+            {
+              "id": "a_voice",
+              "source": "src_main",
+              "volume": 1.0,
+              "muted": false
+            }
+          ],
+          "captions": {
+            "style": "active_word",
+            "language": "tinglish",
+            "y": 0.78,
+            "safe_zone": true,
+            "keywords": [
+              "AI",
+              "develop",
+              "Eluru",
+              "Aakasam"
+            ],
+            "segments": [
+              {
+                "start": 0.55,
+                "end": 2.42,
+                "text": "AI entha develop ayindho thelusaa?",
+                "words": [
+                  {
+                    "w": "AI",
+                    "s": 0.6,
+                    "e": 0.9
+                  },
+                  {
+                    "w": "entha",
+                    "s": 0.9,
+                    "e": 1.2
+                  },
+                  {
+                    "w": "develop",
+                    "s": 1.2,
+                    "e": 1.65
+                  },
+                  {
+                    "w": "ayindho",
+                    "s": 1.65,
+                    "e": 2.0
+                  },
+                  {
+                    "w": "thelusaa?",
+                    "s": 2.0,
+                    "e": 2.38
+                  }
+                ]
+              },
+              {
+                "start": 3.35,
+                "end": 5.1,
+                "text": "Nenu Eluru lo intlo koorchoni...",
+                "words": [
+                  {
+                    "w": "Nenu",
+                    "s": 3.4,
+                    "e": 3.72
+                  },
+                  {
+                    "w": "Eluru",
+                    "s": 3.72,
+                    "e": 4.02
+                  },
+                  {
+                    "w": "lo",
+                    "s": 4.02,
+                    "e": 4.22
+                  },
+                  {
+                    "w": "intlo",
+                    "s": 4.22,
+                    "e": 4.55
+                  },
+                  {
+                    "w": "koorchoni...",
+                    "s": 4.55,
+                    "e": 5.05
+                  }
+                ]
+              },
+              {
+                "start": 6.1,
+                "end": 7.3,
+                "text": "Aakasam lo nunchi",
+                "words": [
+                  {
+                    "w": "Aakasam",
+                    "s": 6.15,
+                    "e": 6.65
+                  },
+                  {
+                    "w": "lo",
+                    "s": 6.65,
+                    "e": 6.85
+                  },
+                  {
+                    "w": "nunchi",
+                    "s": 6.85,
+                    "e": 7.25
+                  }
+                ]
+              },
+              {
+                "start": 7.75,
+                "end": 8.95,
+                "text": "meetho maatlauthunna.",
+                "words": [
+                  {
+                    "w": "meetho",
+                    "s": 7.8,
+                    "e": 8.15
+                  },
+                  {
+                    "w": "maatlauthunna.",
+                    "s": 8.15,
+                    "e": 8.8
+                  }
+                ]
+              }
+            ]
+          },
+          "motion_layers": [
+            {
+              "id": "hud_hook",
+              "type": "motion",
+              "component": "HudBadge",
+              "kicker": "CHAITUVERSE // REEL LAB",
+              "title": "AI REALITY CHECK",
+              "start": 0.4,
+              "end": 2.35,
+              "position": {
+                "x": 0.5,
+                "y": 0.085
+              },
+              "accent": "#38BDF8",
+              "depth": "safe_top_zone",
+              "sound": {
+                "asset": "pop",
+                "offset": 0.05
+              }
+            },
+            {
+              "id": "wave_hook",
+              "type": "motion",
+              "component": "AudioWaveformBar",
+              "start": 0.5,
+              "end": 2.35,
+              "position": {
+                "x": 0.5,
+                "y": 0.14
+              },
+              "accent": "#38BDF8",
+              "depth": "safe_top_zone"
+            },
+            {
+              "id": "pin_eluru",
+              "type": "motion",
+              "component": "LocationPinCard",
+              "kicker": "GPS ORIGIN",
+              "title": "Eluru, AP (At Home)",
+              "start": 2.55,
+              "end": 5.75,
+              "position": {
+                "x": 0.3,
+                "y": 0.095
+              },
+              "accent": "#F59E0B",
+              "depth": "safe_sky_left",
+              "sound": {
+                "asset": "notification",
+                "offset": 0.2
+              }
+            },
+            {
+              "id": "alt_counter",
+              "type": "motion",
+              "component": "AltitudeCounter",
+              "title": "LIVE ALTITUDE",
+              "from_val": 0,
+              "to_val": 12400,
+              "unit": "FT",
+              "start": 2.55,
+              "end": 5.75,
+              "position": {
+                "x": 0.74,
+                "y": 0.115
+              },
+              "accent": "#8B5CF6",
+              "depth": "safe_sky_right"
+            },
+            {
+              "id": "hud_live",
+              "type": "motion",
+              "component": "HudBadge",
+              "kicker": "MOTIONGURU AI",
+              "title": "LIVE FROM THE SKY",
+              "start": 5.95,
+              "end": 9.65,
+              "position": {
+                "x": 0.5,
+                "y": 0.085
+              },
+              "accent": "#38BDF8",
+              "depth": "safe_top_zone"
+            }
+          ],
+          "camera_events": [
+            {
+              "id": "cam_pullout",
+              "preset": "dolly_out",
+              "mode": "source_baked",
+              "start": 2.2,
+              "end": 5.8,
+              "note": "Source single-take pullback CU -> WS"
+            },
+            {
+              "id": "cam_pushin",
+              "preset": "push_in",
+              "mode": "source_baked",
+              "start": 5.8,
+              "end": 8.4,
+              "note": "Source single-take push-in WS -> CU"
+            }
+          ],
+          "transitions": [],
+          "sfx_events": [],
+          "music": null
+        },
+        "scenes": [
+          {
+            "id": "scene_01",
+            "start": 0.0,
+            "end": 10.027,
+            "duration": 10.027,
+            "confidence": 0.85
+          }
+        ],
+        "keyframes": {},
+        "brand": {
+          "id": "chaituverse",
+          "name": "CHAITUVERSE",
+          "accent": "#8B5CF6",
+          "secondary": "#38BDF8",
+          "font_head": "Poppins",
+          "font_body": "Inter"
+        },
+        "export_settings": {
+          "preset": "instagram_reels",
+          "format": "mp4",
+          "resolution": "720x1280",
+          "fps": 24,
+          "loudness_lufs": -14.0,
+          "keep_original_voice": true
+        }
+      }
+    ],
+    "redo_stack": []
+  }
+}

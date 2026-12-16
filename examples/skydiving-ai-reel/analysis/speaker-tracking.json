@@ -1,0 +1,16 @@
+{
+  "speaker_position": "center_estimated",
+  "average_face_center": {
+    "x": 0.5,
+    "y": 0.36
+  },
+  "face_samples": [],
+  "negative_space_scores": {
+    "top_left": 0.511,
+    "top_right": 0.201,
+    "bottom_left": 0.611,
+    "bottom_right": 0.616
+  },
+  "recommended_graphic_zone": "bottom_right",
+  "confidence": 0.2
+}

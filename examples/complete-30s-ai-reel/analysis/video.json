@@ -1,0 +1,24 @@
+{
+  "source": "C:\\Users\\ASUS\\AppData\\Local\\Temp\\mguru-master-00nfeiya\\stitched_raw.mp4",
+  "filename": "stitched_raw.mp4",
+  "width": 720,
+  "height": 1280,
+  "aspect_ratio": "9:16",
+  "orientation": "portrait",
+  "fps": 23.967,
+  "duration": 30.0,
+  "codec": "h264",
+  "bitrate": 3039305,
+  "has_audio": true,
+  "audio_tracks": [
+    {
+      "index": 1,
+      "codec": "aac",
+      "sample_rate": 48000,
+      "channels": 2
+    }
+  ],
+  "confidence": {
+    "metadata": 1.0
+  }
+}

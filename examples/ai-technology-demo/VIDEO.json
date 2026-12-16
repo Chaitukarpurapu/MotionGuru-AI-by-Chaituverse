@@ -1,0 +1,175 @@
+{
+  "schema": "video-blueprint/1.0",
+  "video": {
+    "source": "E:\\MotionGuru-AI-by-Chaituverse\\examples\\ai-technology-demo\\output_demo.mp4",
+    "filename": "output_demo.mp4",
+    "width": 720,
+    "height": 1280,
+    "aspect_ratio": "9:16",
+    "orientation": "portrait",
+    "fps": 24.0,
+    "duration": 8.5,
+    "codec": "h264",
+    "bitrate": 1276523,
+    "has_audio": true,
+    "audio_tracks": [
+      {
+        "index": 1,
+        "codec": "aac",
+        "sample_rate": 48000,
+        "channels": 2
+      }
+    ],
+    "confidence": {
+      "metadata": 1.0
+    }
+  },
+  "dna": {
+    "schema": "video-dna/1.0",
+    "measured": {
+      "duration_seconds": 8.5,
+      "resolution": "720x1280",
+      "aspect_ratio": "9:16",
+      "fps": 24.0,
+      "scene_count": 1,
+      "average_shot_duration_sec": 8.5,
+      "dominant_colors": [
+        "#0C0C24",
+        "#0C2424",
+        "#24243C",
+        "#0C0C0C",
+        "#242424"
+      ],
+      "lighting_profile": "low_key",
+      "speaking_speed_wpm": 135.3,
+      "rms_db": -11.88
+    },
+    "estimated": {
+      "editing_rhythm": "deliberate_cinematic",
+      "visual_density": "medium_clean",
+      "camera_language": "static",
+      "motion_intensity": "restrained",
+      "typography_system": "Sans display headline + readable lower-zone captions",
+      "caption_behavior": "Synchronized active-word emphasis inside 9:16/16:9 safe margins",
+      "transition_pattern": "Hard cuts on sentence boundaries with occasional whoosh bridge",
+      "sound_design_pattern": "Dialogue-first mix with ducked ambient bed and transient UI cues",
+      "story_structure": "Hook -> Context -> Visual Proof -> Takeaway"
+    }
+  },
+  "semantic": {
+    "main_subject": "ChatGPT",
+    "keywords": [
+      "chatgpt",
+      "evolve",
+      "ayindi.",
+      "claude",
+      "antigravity",
+      "tools",
+      "editing",
+      "automate",
+      "cheyochu."
+    ],
+    "entities": [
+      {
+        "term": "ChatGPT",
+        "normalized": "ChatGPT",
+        "category": "ai_assistant",
+        "disambiguation": "AI model by OpenAI",
+        "timestamp": 0.3,
+        "confidence": 0.94
+      },
+      {
+        "term": "Claude",
+        "normalized": "Claude",
+        "category": "ai_assistant",
+        "disambiguation": "AI assistant by Anthropic (not weather cloud)",
+        "timestamp": 3.5,
+        "confidence": 0.94
+      },
+      {
+        "term": "Antigravity",
+        "normalized": "Google Antigravity",
+        "category": "ai_ide",
+        "disambiguation": "Agentic AI IDE (not physics anti-gravity)",
+        "timestamp": 4.4,
+        "confidence": 0.94
+      }
+    ],
+    "emotional_context": "educational_energetic",
+    "story_progression": [
+      {
+        "stage": "hook",
+        "start": 0.0,
+        "end": 3.0,
+        "summary": "ChatGPT ippudu chaala evolve ayindi. Claude and Antigravity"
+      },
+      {
+        "stage": "core_explanation",
+        "start": 3.0,
+        "end": 6.8,
+        "summary": "Key concepts & tool explanation"
+      },
+      {
+        "stage": "payoff_cta",
+        "start": 6.8,
+        "end": 8.5,
+        "summary": "Antigravity laanti AI tools tho editing automate cheyochu."
+      }
+    ],
+    "hook": "ChatGPT ippudu chaala evolve ayindi. Claude and Antigravity",
+    "educational_value": "Demonstrates spoken concepts with timed visual anchors",
+    "call_to_action": "Antigravity laanti AI tools tho editing automate cheyochu.",
+    "recommended_negative_space": "bottom_right",
+    "creative_opportunities": [
+      {
+        "trigger_word": "ChatGPT",
+        "timestamp": 0.3,
+        "component": "BrandFeatureCard",
+        "layer_type": "logo",
+        "title": "ChatGPT",
+        "subtitle": "AI model by OpenAI",
+        "reason": "Introduce authorized/clean card when 'ChatGPT' is spoken",
+        "confidence": 0.9
+      },
+      {
+        "trigger_word": "evolve",
+        "timestamp": 2.0,
+        "component": "RotatingGlobe",
+        "layer_type": "threejs",
+        "title": "RotatingGlobe",
+        "reason": "Global evolution / AI scale metaphor",
+        "confidence": 0.84
+      },
+      {
+        "trigger_word": "Claude",
+        "timestamp": 3.5,
+        "component": "BrandFeatureCard",
+        "layer_type": "logo",
+        "title": "Claude",
+        "subtitle": "AI assistant by Anthropic (not weather cloud)",
+        "reason": "Introduce authorized/clean card when 'Claude' is spoken",
+        "confidence": 0.9
+      },
+      {
+        "trigger_word": "Antigravity",
+        "timestamp": 4.4,
+        "component": "BrandFeatureCard",
+        "layer_type": "logo",
+        "title": "Google Antigravity",
+        "subtitle": "Agentic AI IDE (not physics anti-gravity)",
+        "reason": "Introduce authorized/clean card when 'Google Antigravity' is spoken",
+        "confidence": 0.9
+      },
+      {
+        "trigger_word": "automate",
+        "timestamp": 7.6,
+        "component": "WorkflowDiagram",
+        "layer_type": "motion",
+        "title": "WorkflowDiagram",
+        "reason": "Animated connected automation workflow",
+        "confidence": 0.84
+      }
+    ],
+    "confidence": 0.86
+  }
+}

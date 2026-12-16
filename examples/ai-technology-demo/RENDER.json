@@ -1,0 +1,8 @@
+{
+  "preset": "instagram_reels",
+  "format": "mp4",
+  "resolution": "720x1280",
+  "fps": 24,
+  "loudness_lufs": -14.0,
+  "keep_original_voice": true
+}

@@ -1,0 +1,19 @@
+{
+  "palette": [
+    "#0C0C0C",
+    "#242424",
+    "#0C2424",
+    "#3C3C3C",
+    "#0C240C"
+  ],
+  "lighting": "low_key",
+  "brand": {
+    "id": "chaituverse",
+    "name": "CHAITUVERSE",
+    "accent": "#8B5CF6",
+    "secondary": "#38BDF8",
+    "font_head": "Poppins",
+    "font_body": "Inter"
+  },
+  "recommended_zone": "top_left"
+}

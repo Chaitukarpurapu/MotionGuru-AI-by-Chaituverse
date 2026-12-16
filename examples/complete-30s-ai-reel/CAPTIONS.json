@@ -1,0 +1,978 @@
+{
+  "config": {
+    "style": "script_duo",
+    "language": "tinglish",
+    "y": 0.78,
+    "safe_zone": true,
+    "keywords": [
+      "AI",
+      "evolve",
+      "Eluru",
+      "MotionGuru",
+      "3D",
+      "GURU"
+    ],
+    "segments": [
+      {
+        "start": 0.35,
+        "end": 2.5,
+        "text": "AI ippudu entha evolve ayindho thelusa?",
+        "words": [
+          {
+            "w": "AI",
+            "s": 0.35,
+            "e": 0.529
+          },
+          {
+            "w": "ippudu",
+            "s": 0.529,
+            "e": 0.887
+          },
+          {
+            "w": "entha",
+            "s": 0.887,
+            "e": 1.201
+          },
+          {
+            "w": "evolve",
+            "s": 1.201,
+            "e": 1.559
+          },
+          {
+            "w": "ayindho",
+            "s": 1.559,
+            "e": 1.962
+          },
+          {
+            "w": "thelusa?",
+            "s": 1.962,
+            "e": 2.5
+          }
+        ],
+        "style": "script_duo"
+      },
+      {
+        "start": 2.85,
+        "end": 4.65,
+        "text": "Nenu Eluru lo intlo koorchoni",
+        "words": [
+          {
+            "w": "Nenu",
+            "s": 2.85,
+            "e": 3.159
+          },
+          {
+            "w": "Eluru",
+            "s": 3.159,
+            "e": 3.519
+          },
+          {
+            "w": "lo",
+            "s": 3.519,
+            "e": 3.724
+          },
+          {
+            "w": "intlo",
+            "s": 3.724,
+            "e": 4.084
+          },
+          {
+            "w": "koorchoni",
+            "s": 4.084,
+            "e": 4.65
+          }
+        ],
+        "style": "script_duo"
+      },
+      {
+        "start": 4.7,
+        "end": 5.65,
+        "text": "direct ga sky lo",
+        "words": [
+          {
+            "w": "direct",
+            "s": 4.7,
+            "e": 5.062
+          },
+          {
+            "w": "ga",
+            "s": 5.062,
+            "e": 5.243
+          },
+          {
+            "w": "sky",
+            "s": 5.243,
+            "e": 5.469
+          },
+          {
+            "w": "lo",
+            "s": 5.469,
+            "e": 5.65
+          }
+        ],
+        "style": "script_duo"
+      },
+      {
+        "start": 5.66,
+        "end": 6.95,
+        "text": "nunchi meetho matladtunna.",
+        "words": [
+          {
+            "w": "nunchi",
+            "s": 5.66,
+            "e": 5.982
+          },
+          {
+            "w": "meetho",
+            "s": 5.982,
+            "e": 6.305
+          },
+          {
+            "w": "matladtunna.",
+            "s": 6.305,
+            "e": 6.95
+          }
+        ],
+        "style": "script_duo"
+      },
+      {
+        "start": 7.3,
+        "end": 9.1,
+        "text": "Normal ga oka 40-sec reel",
+        "words": [
+          {
+            "w": "Normal",
+            "s": 7.3,
+            "e": 7.78
+          },
+          {
+            "w": "ga",
+            "s": 7.78,
+            "e": 8.02
+          },
+          {
+            "w": "oka",
+            "s": 8.02,
+            "e": 8.32
+          },
+          {
+            "w": "40-sec",
+            "s": 8.32,
+            "e": 8.74
+          },
+          {
+            "w": "reel",
+            "s": 8.74,
+            "e": 9.1
+          }
+        ],
+        "style": "mint_pop"
+      },
+      {
+        "start": 9.12,
+        "end": 11.08,
+        "text": "edit cheyadaniki 4 hrs padtundi.",
+        "words": [
+          {
+            "w": "edit",
+            "s": 9.12,
+            "e": 9.414
+          },
+          {
+            "w": "cheyadaniki",
+            "s": 9.414,
+            "e": 10.051
+          },
+          {
+            "w": "4",
+            "s": 10.051,
+            "e": 10.198
+          },
+          {
+            "w": "hrs",
+            "s": 10.198,
+            "e": 10.443
+          },
+          {
+            "w": "padtundi.",
+            "s": 10.443,
+            "e": 11.08
+          }
+        ],
+        "style": "mint_pop"
+      },
+      {
+        "start": 11.2,
+        "end": 13.3,
+        "text": "Kaani MotionGuru lo oka prompt isthe,",
+        "words": [
+          {
+            "w": "Kaani",
+            "s": 11.2,
+            "e": 11.53
+          },
+          {
+            "w": "MotionGuru",
+            "s": 11.53,
+            "e": 12.097
+          },
+          {
+            "w": "lo",
+            "s": 12.097,
+            "e": 12.285
+          },
+          {
+            "w": "oka",
+            "s": 12.285,
+            "e": 12.521
+          },
+          {
+            "w": "prompt",
+            "s": 12.521,
+            "e": 12.899
+          },
+          {
+            "w": "isthe,",
+            "s": 12.899,
+            "e": 13.3
+          }
+        ],
+        "style": "mint_pop"
+      },
+      {
+        "start": 13.38,
+        "end": 14.033,
+        "text": "3D skills,",
+        "words": [
+          {
+            "w": "3D",
+            "s": 13.38,
+            "e": 13.574
+          },
+          {
+            "w": "skills,",
+            "s": 13.574,
+            "e": 14.033
+          }
+        ],
+        "style": "mint_pop"
+      },
+      {
+        "start": 14.033,
+        "end": 15.05,
+        "text": "pro sound effects",
+        "words": [
+          {
+            "w": "pro",
+            "s": 14.033,
+            "e": 14.276
+          },
+          {
+            "w": "sound",
+            "s": 14.276,
+            "e": 14.614
+          },
+          {
+            "w": "effects",
+            "s": 14.614,
+            "e": 15.05
+          }
+        ],
+        "style": "mint_pop"
+      },
+      {
+        "start": 15.08,
+        "end": 16.65,
+        "text": "anni auto ga set avtay.",
+        "words": [
+          {
+            "w": "anni",
+            "s": 15.08,
+            "e": 15.384
+          },
+          {
+            "w": "auto",
+            "s": 15.384,
+            "e": 15.688
+          },
+          {
+            "w": "ga",
+            "s": 15.688,
+            "e": 15.89
+          },
+          {
+            "w": "set",
+            "s": 15.89,
+            "e": 16.144
+          },
+          {
+            "w": "avtay.",
+            "s": 16.144,
+            "e": 16.65
+          }
+        ],
+        "style": "mint_pop"
+      },
+      {
+        "start": 16.72,
+        "end": 17.75,
+        "text": "Ikkada choodandi—",
+        "words": [
+          {
+            "w": "Ikkada",
+            "s": 16.72,
+            "e": 17.154
+          },
+          {
+            "w": "choodandi—",
+            "s": 17.154,
+            "e": 17.75
+          }
+        ],
+        "style": "paper_tags"
+      },
+      {
+        "start": 17.85,
+        "end": 19.35,
+        "text": "Tinglish dual-font captions,",
+        "words": [
+          {
+            "w": "Tinglish",
+            "s": 17.85,
+            "e": 18.326
+          },
+          {
+            "w": "dual-font",
+            "s": 18.326,
+            "e": 18.802
+          },
+          {
+            "w": "captions,",
+            "s": 18.802,
+            "e": 19.35
+          }
+        ],
+        "style": "paper_tags"
+      },
+      {
+        "start": 19.45,
+        "end": 20.8,
+        "text": "floating 3D phone mockups,",
+        "words": [
+          {
+            "w": "floating",
+            "s": 19.45,
+            "e": 19.879
+          },
+          {
+            "w": "3D",
+            "s": 19.879,
+            "e": 20.05
+          },
+          {
+            "w": "phone",
+            "s": 20.05,
+            "e": 20.35
+          },
+          {
+            "w": "mockups,",
+            "s": 20.35,
+            "e": 20.8
+          }
+        ],
+        "style": "script_duo"
+      },
+      {
+        "start": 20.85,
+        "end": 22.3,
+        "text": "glossy 3D emojis,",
+        "words": [
+          {
+            "w": "glossy",
+            "s": 20.85,
+            "e": 21.39
+          },
+          {
+            "w": "3D",
+            "s": 21.39,
+            "e": 21.659
+          },
+          {
+            "w": "emojis,",
+            "s": 21.659,
+            "e": 22.3
+          }
+        ],
+        "style": "script_duo"
+      },
+      {
+        "start": 22.35,
+        "end": 23.85,
+        "text": "and cinema whoosh impacts,",
+        "words": [
+          {
+            "w": "and",
+            "s": 22.35,
+            "e": 22.588
+          },
+          {
+            "w": "cinema",
+            "s": 22.588,
+            "e": 22.969
+          },
+          {
+            "w": "whoosh",
+            "s": 22.969,
+            "e": 23.35
+          },
+          {
+            "w": "impacts,",
+            "s": 23.35,
+            "e": 23.85
+          }
+        ],
+        "style": "script_duo"
+      },
+      {
+        "start": 23.95,
+        "end": 25.35,
+        "text": "anni oka normal Windows laptop",
+        "words": [
+          {
+            "w": "anni",
+            "s": 23.95,
+            "e": 24.183
+          },
+          {
+            "w": "oka",
+            "s": 24.183,
+            "e": 24.378
+          },
+          {
+            "w": "normal",
+            "s": 24.378,
+            "e": 24.689
+          },
+          {
+            "w": "Windows",
+            "s": 24.689,
+            "e": 25.039
+          },
+          {
+            "w": "laptop",
+            "s": 25.039,
+            "e": 25.35
+          }
+        ],
+        "style": "mint_pop"
+      },
+      {
+        "start": 25.38,
+        "end": 26.68,
+        "text": "lo free ga render avtunnayi.",
+        "words": [
+          {
+            "w": "lo",
+            "s": 25.38,
+            "e": 25.524
+          },
+          {
+            "w": "free",
+            "s": 25.524,
+            "e": 25.741
+          },
+          {
+            "w": "ga",
+            "s": 25.741,
+            "e": 25.886
+          },
+          {
+            "w": "render",
+            "s": 25.886,
+            "e": 26.174
+          },
+          {
+            "w": "avtunnayi.",
+            "s": 26.174,
+            "e": 26.68
+          }
+        ],
+        "style": "mint_pop"
+      },
+      {
+        "start": 27.15,
+        "end": 29.85,
+        "text": "Comment GURU for repo link!",
+        "words": [
+          {
+            "w": "Comment",
+            "s": 27.15,
+            "e": 27.844
+          },
+          {
+            "w": "GURU",
+            "s": 27.844,
+            "e": 28.307
+          },
+          {
+            "w": "for",
+            "s": 28.307,
+            "e": 28.693
+          },
+          {
+            "w": "repo",
+            "s": 28.693,
+            "e": 29.156
+          },
+          {
+            "w": "link!",
+            "s": 29.156,
+            "e": 29.85
+          }
+        ],
+        "style": "script_duo"
+      }
+    ]
+  },
+  "transcript": {
+    "language": "tinglish",
+    "source": "provided",
+    "word_count": 75,
+    "text": "AI ippudu entha evolve ayindho thelusa? Nenu Eluru lo intlo koorchoni direct ga sky lo nunchi meetho matladtunna. Normal ga oka 40-sec reel edit cheyadaniki 4 hrs padtundi. Kaani MotionGuru lo oka prompt isthe, 3D skills, pro sound effects anni auto ga set avtay. Ikkada choodandi— Tinglish dual-font captions, floating 3D phone mockups, glossy 3D emojis, and cinema whoosh impacts, anni oka normal Windows laptop lo free ga render avtunnayi. Comment GURU for repo link!",
+    "sentences": [
+      {
+        "id": "sent_01",
+        "start": 0.35,
+        "end": 2.5,
+        "text": "AI ippudu entha evolve ayindho thelusa?",
+        "word_count": 6
+      },
+      {
+        "id": "sent_02",
+        "start": 2.85,
+        "end": 6.95,
+        "text": "Nenu Eluru lo intlo koorchoni direct ga sky lo nunchi meetho matladtunna.",
+        "word_count": 12
+      },
+      {
+        "id": "sent_03",
+        "start": 7.3,
+        "end": 11.08,
+        "text": "Normal ga oka 40-sec reel edit cheyadaniki 4 hrs padtundi.",
+        "word_count": 10
+      },
+      {
+        "id": "sent_04",
+        "start": 11.2,
+        "end": 15.89,
+        "text": "Kaani MotionGuru lo oka prompt isthe, 3D skills, pro sound effects anni auto ga",
+        "word_count": 14
+      },
+      {
+        "id": "sent_05",
+        "start": 15.89,
+        "end": 16.65,
+        "text": "set avtay.",
+        "word_count": 2
+      },
+      {
+        "id": "sent_06",
+        "start": 16.72,
+        "end": 22.969,
+        "text": "Ikkada choodandi— Tinglish dual-font captions, floating 3D phone mockups, glossy 3D emojis, and cinema",
+        "word_count": 14
+      },
+      {
+        "id": "sent_07",
+        "start": 22.969,
+        "end": 26.68,
+        "text": "whoosh impacts, anni oka normal Windows laptop lo free ga render avtunnayi.",
+        "word_count": 12
+      },
+      {
+        "id": "sent_08",
+        "start": 27.15,
+        "end": 29.85,
+        "text": "Comment GURU for repo link!",
+        "word_count": 5
+      }
+    ],
+    "words": [
+      {
+        "w": "AI",
+        "s": 0.35,
+        "e": 0.529
+      },
+      {
+        "w": "ippudu",
+        "s": 0.529,
+        "e": 0.887
+      },
+      {
+        "w": "entha",
+        "s": 0.887,
+        "e": 1.201
+      },
+      {
+        "w": "evolve",
+        "s": 1.201,
+        "e": 1.559
+      },
+      {
+        "w": "ayindho",
+        "s": 1.559,
+        "e": 1.962
+      },
+      {
+        "w": "thelusa?",
+        "s": 1.962,
+        "e": 2.5
+      },
+      {
+        "w": "Nenu",
+        "s": 2.85,
+        "e": 3.159
+      },
+      {
+        "w": "Eluru",
+        "s": 3.159,
+        "e": 3.519
+      },
+      {
+        "w": "lo",
+        "s": 3.519,
+        "e": 3.724
+      },
+      {
+        "w": "intlo",
+        "s": 3.724,
+        "e": 4.084
+      },
+      {
+        "w": "koorchoni",
+        "s": 4.084,
+        "e": 4.65
+      },
+      {
+        "w": "direct",
+        "s": 4.7,
+        "e": 5.062
+      },
+      {
+        "w": "ga",
+        "s": 5.062,
+        "e": 5.243
+      },
+      {
+        "w": "sky",
+        "s": 5.243,
+        "e": 5.469
+      },
+      {
+        "w": "lo",
+        "s": 5.469,
+        "e": 5.65
+      },
+      {
+        "w": "nunchi",
+        "s": 5.66,
+        "e": 5.982
+      },
+      {
+        "w": "meetho",
+        "s": 5.982,
+        "e": 6.305
+      },
+      {
+        "w": "matladtunna.",
+        "s": 6.305,
+        "e": 6.95
+      },
+      {
+        "w": "Normal",
+        "s": 7.3,
+        "e": 7.78
+      },
+      {
+        "w": "ga",
+        "s": 7.78,
+        "e": 8.02
+      },
+      {
+        "w": "oka",
+        "s": 8.02,
+        "e": 8.32
+      },
+      {
+        "w": "40-sec",
+        "s": 8.32,
+        "e": 8.74
+      },
+      {
+        "w": "reel",
+        "s": 8.74,
+        "e": 9.1
+      },
+      {
+        "w": "edit",
+        "s": 9.12,
+        "e": 9.414
+      },
+      {
+        "w": "cheyadaniki",
+        "s": 9.414,
+        "e": 10.051
+      },
+      {
+        "w": "4",
+        "s": 10.051,
+        "e": 10.198
+      },
+      {
+        "w": "hrs",
+        "s": 10.198,
+        "e": 10.443
+      },
+      {
+        "w": "padtundi.",
+        "s": 10.443,
+        "e": 11.08
+      },
+      {
+        "w": "Kaani",
+        "s": 11.2,
+        "e": 11.53
+      },
+      {
+        "w": "MotionGuru",
+        "s": 11.53,
+        "e": 12.097
+      },
+      {
+        "w": "lo",
+        "s": 12.097,
+        "e": 12.285
+      },
+      {
+        "w": "oka",
+        "s": 12.285,
+        "e": 12.521
+      },
+      {
+        "w": "prompt",
+        "s": 12.521,
+        "e": 12.899
+      },
+      {
+        "w": "isthe,",
+        "s": 12.899,
+        "e": 13.3
+      },
+      {
+        "w": "3D",
+        "s": 13.38,
+        "e": 13.574
+      },
+      {
+        "w": "skills,",
+        "s": 13.574,
+        "e": 14.033
+      },
+      {
+        "w": "pro",
+        "s": 14.033,
+        "e": 14.276
+      },
+      {
+        "w": "sound",
+        "s": 14.276,
+        "e": 14.614
+      },
+      {
+        "w": "effects",
+        "s": 14.614,
+        "e": 15.05
+      },
+      {
+        "w": "anni",
+        "s": 15.08,
+        "e": 15.384
+      },
+      {
+        "w": "auto",
+        "s": 15.384,
+        "e": 15.688
+      },
+      {
+        "w": "ga",
+        "s": 15.688,
+        "e": 15.89
+      },
+      {
+        "w": "set",
+        "s": 15.89,
+        "e": 16.144
+      },
+      {
+        "w": "avtay.",
+        "s": 16.144,
+        "e": 16.65
+      },
+      {
+        "w": "Ikkada",
+        "s": 16.72,
+        "e": 17.154
+      },
+      {
+        "w": "choodandi—",
+        "s": 17.154,
+        "e": 17.75
+      },
+      {
+        "w": "Tinglish",
+        "s": 17.85,
+        "e": 18.326
+      },
+      {
+        "w": "dual-font",
+        "s": 18.326,
+        "e": 18.802
+      },
+      {
+        "w": "captions,",
+        "s": 18.802,
+        "e": 19.35
+      },
+      {
+        "w": "floating",
+        "s": 19.45,
+        "e": 19.879
+      },
+      {
+        "w": "3D",
+        "s": 19.879,
+        "e": 20.05
+      },
+      {
+        "w": "phone",
+        "s": 20.05,
+        "e": 20.35
+      },
+      {
+        "w": "mockups,",
+        "s": 20.35,
+        "e": 20.8
+      },
+      {
+        "w": "glossy",
+        "s": 20.85,
+        "e": 21.39
+      },
+      {
+        "w": "3D",
+        "s": 21.39,
+        "e": 21.659
+      },
+      {
+        "w": "emojis,",
+        "s": 21.659,
+        "e": 22.3
+      },
+      {
+        "w": "and",
+        "s": 22.35,
+        "e": 22.588
+      },
+      {
+        "w": "cinema",
+        "s": 22.588,
+        "e": 22.969
+      },
+      {
+        "w": "whoosh",
+        "s": 22.969,
+        "e": 23.35
+      },
+      {
+        "w": "impacts,",
+        "s": 23.35,
+        "e": 23.85
+      },
+      {
+        "w": "anni",
+        "s": 23.95,
+        "e": 24.183
+      },
+      {
+        "w": "oka",
+        "s": 24.183,
+        "e": 24.378
+      },
+      {
+        "w": "normal",
+        "s": 24.378,
+        "e": 24.689
+      },
+      {
+        "w": "Windows",
+        "s": 24.689,
+        "e": 25.039
+      },
+      {
+        "w": "laptop",
+        "s": 25.039,
+        "e": 25.35
+      },
+      {
+        "w": "lo",
+        "s": 25.38,
+        "e": 25.524
+      },
+      {
+        "w": "free",
+        "s": 25.524,
+        "e": 25.741
+      },
+      {
+        "w": "ga",
+        "s": 25.741,
+        "e": 25.886
+      },
+      {
+        "w": "render",
+        "s": 25.886,
+        "e": 26.174
+      },
+      {
+        "w": "avtunnayi.",
+        "s": 26.174,
+        "e": 26.68
+      },
+      {
+        "w": "Comment",
+        "s": 27.15,
+        "e": 27.844
+      },
+      {
+        "w": "GURU",
+        "s": 27.844,
+        "e": 28.307
+      },
+      {
+        "w": "for",
+        "s": 28.307,
+        "e": 28.693
+      },
+      {
+        "w": "repo",
+        "s": 28.693,
+        "e": 29.156
+      },
+      {
+        "w": "link!",
+        "s": 29.156,
+        "e": 29.85
+      }
+    ]
+  }
+}

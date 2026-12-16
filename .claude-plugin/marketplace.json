@@ -1,0 +1,15 @@
+{
+  "name": "motionguru-ai-by-chaituverse",
+  "description": "AI video editing, Tinglish/Hinglish caption lockups, 3D video skills, and damped-spring motion graphics by Chaituverse.",
+  "owner": {
+    "name": "Chaituverse",
+    "url": "https://github.com/Chaitukarpurapu/MotionGuru-AI-by-Chaituverse"
+  },
+  "plugins": [
+    {
+      "name": "motionguru-ai-by-Chaituverse",
+      "source": "./",
+      "description": "Local-first AI video editing skills, VIDEO.md decoder, 3D Emojis, Cursor Morph UI, and dual-output Google Flow prompts."
+    }
+  ]
+}

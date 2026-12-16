@@ -1,0 +1,39 @@
+{
+  "assets": [
+    {
+      "id": "brandfeaturecard_001",
+      "component": "BrandFeatureCard",
+      "type": "logo",
+      "license": "MIT (MotionGuru Procedural / Authorized User Asset)",
+      "attribution_required": false
+    },
+    {
+      "id": "rotatingglobe_002",
+      "component": "RotatingGlobe",
+      "type": "threejs",
+      "license": "MIT (MotionGuru Procedural / Authorized User Asset)",
+      "attribution_required": false
+    },
+    {
+      "id": "brandfeaturecard_003",
+      "component": "BrandFeatureCard",
+      "type": "logo",
+      "license": "MIT (MotionGuru Procedural / Authorized User Asset)",
+      "attribution_required": false
+    },
+    {
+      "id": "floatinginterfacecard_004",
+      "component": "FloatingInterfaceCard",
+      "type": "ui",
+      "license": "MIT (MotionGuru Procedural / Authorized User Asset)",
+      "attribution_required": false
+    },
+    {
+      "id": "workflowdiagram_005",
+      "component": "WorkflowDiagram",
+      "type": "motion",
+      "license": "MIT (MotionGuru Procedural / Authorized User Asset)",
+      "attribution_required": false
+    }
+  ]
+}
