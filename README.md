@@ -9,6 +9,10 @@
 [![Three.js r187](https://img.shields.io/badge/Three.js-r187%20MIT-049EF4.svg)](docs/hyperframes-shotcraft-architecture.md)
 [![CPU Friendly](https://img.shields.io/badge/Windows%20CPU-Zero%20Paid%20APIs-10B981.svg)](docs/QUICKSTART.md)
 
+<p align="center">
+  <img src="docs/media/hero-banner.webp" alt="MotionGuru AI by Chaituverse — 3D Motion, Captions & Sound Engine" width="100%" />
+</p>
+
 ---
 
 ## Why Creators & Developers Switch to MotionGuru AI
@@ -36,6 +40,38 @@ Explore [`examples/complete-30s-ai-reel/`](examples/complete-30s-ai-reel/README.
 2. **HyperFrames Editorial & Rewind Beats (`07.10–16.70s`):** `PhysicalInsert` paper callout (`4 HRS / REEL`), VHS `<< AUTO-EDIT` `RewindGlitchCut`, `RackFocusCard`, and crisp `mint_pop` captions.
 3. **Rooftop 3D Proof (`16.70–26.70s`):** Isometric `Phone3D`, glossy `ThreeDEmoji`, live pulsing `AudioWaveformBar`, and `paper_tags` → `script_duo` → `mint_pop` rhythm switches.
 4. **Three.js Wet Mirror Studio End-Card (`26.70–30.00s`):** Sculpted chrome **`GURU`** monolith landing onto a reflective `Reflector` studio floor with volumetric spotlight beams and Pro `-14 LUFS` SFX hits.
+
+### Verified CPU-Rendered Outputs (`Chromium Pipe + Three.js + MediaPipe`)
+
+| Behind-Presenter Eluru Geo Map (`GeoMapPin`) | Three.js Wet Mirror Floor (`Studio3DStage`) | Zero-Disk Pipe UI & 3D Emojis |
+| :---: | :---: | :---: |
+| <img src="docs/media/render-geomap-behind.webp" alt="Behind-Presenter Eluru Geo Radar Map" width="260" /> | <img src="docs/media/render-3d-stage.webp" alt="Three.js Wet Mirror Floor Extruded GURU Monolith" width="260" /> | <img src="examples/pipe-render-demo/still_preview_2s.png" alt="Zero-Disk Pipe 3D Phone and Emoji Preview" width="260" /> |
+
+<p align="center">
+  <img src="docs/media/render-30s-sheet.webp" alt="Complete 30s Stitched 9:16 Tinglish Reel — 15-Frame Contact Sheet" width="100%" />
+</p>
+<p align="center">
+  <sub>Actual 15-frame contact sheet exported from <code>output_master_reel.mp4</code> (720×1280 @ 24fps, QC <code>PASS</code>, -14 LUFS)</sub>
+</p>
+
+### Visual Style Boards & Cursor Morph UI
+
+| Presenter & Explainer Layouts *(Style Board)* | Kinetic Type, Glass UI & Portal FX *(Style Board)* |
+| :---: | :---: |
+| <img src="docs/media/board-presenter.webp" alt="Presenter & Explainer Style Board" width="440" /> | <img src="docs/media/board-motion.webp" alt="Kinetic Motion & VFX Style Board" width="440" /> |
+
+<details>
+<summary><strong>Explore Full 35-Style Visual Direction Matrix &amp; Cursor Morph UI Widget</strong></summary>
+
+<p align="center">
+  <img src="docs/media/style-matrix-35.webp" alt="MotionGuru AI 35 Creative Direction Styles" width="100%" />
+</p>
+
+<p align="center">
+  <img src="examples/cursor-morph-widget/contact_sheet.png" alt="Zero-Disk Pillow Cursor Morph UI Widget Render" width="90%" />
+</p>
+
+</details>
 
 Plus see the synthetic talking-head starter fixture in [`examples/ai-technology-demo/`](examples/ai-technology-demo/README.md).
 
